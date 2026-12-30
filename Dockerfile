@@ -15,4 +15,5 @@ COPY . .
 RUN DJANGO_SECRET_KEY=build-only uv run --no-dev python manage.py collectstatic --noinput
 
 EXPOSE 8000
-CMD ["sh", "-c", "uv run --no-dev python manage.py migrate --noinput && uv run --no-dev gunicorn config.wsgi:application --bind 0.0.0.0:8000 --workers 3"]
+# Database migrations are not run here: deploy/deploy.sh runs them once, before this starts.
+CMD ["uv", "run", "--no-dev", "gunicorn", "config.wsgi:application", "--bind", "0.0.0.0:8000", "--workers", "3"]
