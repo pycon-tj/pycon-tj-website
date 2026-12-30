@@ -1,6 +1,6 @@
 from django.contrib import admin
 
-from .models import Inquiry, Sponsor, Tier
+from .models import InfoPartner, Inquiry, Sponsor, Tier
 
 
 class SponsorInline(admin.TabularInline):
@@ -18,6 +18,12 @@ class TierAdmin(admin.ModelAdmin):
 class SponsorAdmin(admin.ModelAdmin):
     list_display = ["name", "tier", "is_active", "order"]
     list_filter = ["tier", "is_active"]
+
+
+@admin.register(InfoPartner)
+class InfoPartnerAdmin(admin.ModelAdmin):
+    list_display = ["name", "url", "order", "is_active"]
+    list_editable = ["order", "is_active"]
 
 
 @admin.register(Inquiry)

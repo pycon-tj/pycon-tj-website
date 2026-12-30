@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% load i18n suzani_tags %}
+{% block title %}{% translate "Organizers" %} | PyCon Tajikistan 2027{% endblock %}
+{% block description %}{% translate "The Dushanbe Innovation Institute team behind the first PyCon in Tajikistan." %}{% endblock %}
+{% block content %}
+<article class="page">
+  <header class="page-head">
+    <div>
+      <h1>{% translate "Organizers" %}</h1>
+      <p class="lead">{% translate "PyCon Tajikistan is organized by a team at the Dushanbe Innovation Institute, together with Alif and the local Python community." %}</p>
+    </div>
+    <div class="medallion" aria-hidden="true">{% rosette "organizers" 160 %}</div>
+  </header>
+
+  <section class="block">
+    <h2>{% translate "The team" %}</h2>
+    {% if team %}
+      <ul class="team">
+        {% for person in team %}
+          <li>
+            <span class="face">{% if person.photo %}<img src="{{ person.photo.url }}" alt="" width="128" height="128" loading="lazy">{% endif %}</span>
+            <h3>{% if person.url %}<a href="{{ person.url }}" rel="noopener">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</h3>
+            {% if person.local_role %}<p>{{ person.local_role }}</p>{% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p>{% translate "We will introduce the people on the team here soon." %}</p>
+    {% endif %}
+  </section>
+
+  <section class="block">
+    <h2>{% translate "Dushanbe Innovation Institute" %}</h2>
+    <p>{% translate "The institute hosts the conference. It is the first higher education institution in Tajikistan that teaches fully in English." %} <a class="link" href="{{ event.venue_url }}" rel="noopener">dii.tj</a></p>
+    <p>{% translate "Questions? Write to" %} <a class="link" href="mailto:hello@pycon.tj">hello@pycon.tj</a>.</p>
+  </section>
+</article>
+{% endblock %}

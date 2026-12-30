@@ -1,9 +1,11 @@
 from django import forms
 
+from apps.pages.photos import PortraitForm
+
 from .models import Proposal
 
 
-class ProposalForm(forms.ModelForm):
+class ProposalForm(PortraitForm):
     class Meta:
         model = Proposal
         fields = [
@@ -17,12 +19,15 @@ class ProposalForm(forms.ModelForm):
             "name",
             "email",
             "phone",
+            "job",
             "bio",
+            "photo",
             "first_time",
             "wants_mentor",
             "notes",
         ]
         widgets = {
+            "photo": forms.FileInput(attrs={"accept": "image/jpeg,image/png,image/webp"}),
             "abstract": forms.Textarea(attrs={"rows": 5}),
             "outline": forms.Textarea(attrs={"rows": 4}),
             "bio": forms.Textarea(attrs={"rows": 3}),

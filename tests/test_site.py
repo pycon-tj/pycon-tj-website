@@ -11,7 +11,7 @@ pytestmark = pytest.mark.django_db
 
 @pytest.mark.parametrize(
     ("lang", "text"),
-    [("en", "One day of Python"), ("ru", "Один день Python"), ("tg", "Як рӯзи Python")],
+    [("en", "Two days of Python"), ("ru", "Два дня Python"), ("tg", "Ду рӯзи Python")],
 )
 def test_home_page_in_three_languages(client, lang, text):
     response = client.get(f"/{lang}/")
@@ -32,7 +32,8 @@ def test_volunteer_form_saves(client):
     with translation.override("en"):
         url = reverse("volunteer")
     response = client.post(
-        url, {"name": "Test", "email": "t@example.com", "role": "any", "availability": ["full_day"]}
+        url,
+        {"name": "Test", "email": "t@example.com", "role": "any", "availability": ["both_days"]},
     )
     assert response.status_code == 200
     assert VolunteerApplication.objects.count() == 1
@@ -109,18 +110,3 @@ def test_language_links_open_the_same_page_in_each_language(client, start, expec
     page = client.get(start).content.decode()
     for link in expected:
         assert link in page
-
-
-@pytest.mark.parametrize(
-    ("lang", "soon", "old_date"),
-    [
-        ("en", "Coming soon", "December"),
-        ("ru", "Скоро", "декабря"),
-        ("tg", "Ба наздикӣ", "декабри"),
-    ],
-)
-def test_home_says_coming_soon_without_a_date(client, lang, soon, old_date):
-    page = client.get(f"/{lang}/").content.decode()
-    assert soon in page
-    assert old_date not in page
-    assert "days to go" not in page and "до начала" not in page and "рӯз монд" not in page

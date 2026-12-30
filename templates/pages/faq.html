@@ -1,0 +1,21 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Questions and answers" %} | PyCon Tajikistan 2027{% endblock %}
+{% block description %}{% translate "Short answers about tickets, languages, food, visas and talks at PyCon Tajikistan." %}{% endblock %}
+{% block content %}
+<article class="page">
+  <h1>{% translate "Questions and answers" %}</h1>
+  <div class="faq">
+    <details open><summary>{% translate "When and where is it?" %}</summary><p>{{ event.dates_long }}. {% translate "Dushanbe Innovation Institute" %}, {% translate "32B Bahouddinov Street, Dushanbe, Tajikistan" %}. <a class="link" href="{% url 'travel' %}">{% translate "Venue and travel" %}</a></p></details>
+    <details><summary>{% translate "How much is a ticket?" %}</summary><p>{{ event.ticket_price }} {% translate "somoni" %}. {% translate "One ticket covers both days, with lunch and tea." %} <a class="link" href="{% url 'tickets' %}">{% translate "Tickets" %}</a></p></details>
+    <details><summary>{% translate "When can I buy a ticket, and how do I pay?" %}</summary><p>{% translate "Tickets are not on sale yet. We will publish the sale date, the ways to pay and the refund rules on the Tickets page before sales open." %}</p></details>
+    <details><summary>{% translate "What if I cannot afford it?" %}</summary><p>{% translate "Apply for financial aid. We give free tickets and help with travel costs." %} <a class="link" href="{% url 'aid' %}">{% translate "Apply for financial aid" %}</a></p></details>
+    <details><summary>{% translate "I am new to Python. Is it for me?" %}</summary><p>{% translate "Beginners are welcome. Many talks are made for people who are just starting with Python." %}</p></details>
+    <details><summary>{% translate "What language are the talks in?" %}</summary><p>{% translate "Tajik, Russian and English. The program shows the language of each talk." %}</p></details>
+    <details><summary>{% translate "Do I need a laptop?" %}</summary><p>{% translate "Only for workshops." %}</p></details>
+    <details><summary>{% translate "Can I give a talk?" %}</summary><p>{% translate "Yes, also if it is your first one." %} {% translate "Proposals close" %} {% load event_tags %}{{ event.cfp_deadline_dt|longdate }}. <a class="link" href="{% url 'speak' %}">{% translate "Call for speakers" %}</a></p></details>
+    <details><summary>{% translate "Do I need a visa?" %}</summary><p>{% translate "It depends on your passport. The travel page explains how to check and how to ask for an invitation letter." %} <a class="link" href="{% url 'travel' %}#visa">{% translate "Visa and invitation letters" %}</a></p></details>
+    <details><summary>{% translate "My question is not here" %}</summary><p>{% translate "Write to" %} <a class="link" href="mailto:hello@pycon.tj">hello@pycon.tj</a>.</p></details>
+  </div>
+</article>
+{% endblock %}

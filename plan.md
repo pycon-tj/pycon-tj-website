@@ -1,4 +1,4 @@
-# PyCon Tajikistan 2026 — Website Plan
+# PyCon Tajikistan 2027 — Website Plan
 
 > **Python at the Summit.**
 > The site is the conference's first impression for attendees, speakers, sponsors and the PSF. It should look like no other PyCon site, load fast on a mobile connection in Dushanbe, and be easy for volunteers to edit.

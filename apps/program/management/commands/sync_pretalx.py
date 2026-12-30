@@ -2,7 +2,7 @@
 
     python manage.py sync_pretalx
 
-Set PRETALX_EVENT_URL (e.g. https://pretalx.com/pycon-tj-2026) and, for
+Set PRETALX_EVENT_URL (e.g. https://pretalx.com/pycon-tj-2027) and, for
 unpublished schedules, PRETALX_API_TOKEN. Run it from cron every hour, and
 every 5 minutes during event week.
 """

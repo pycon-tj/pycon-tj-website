@@ -1,4 +1,4 @@
-# PyCon Tajikistan 2026: website
+# PyCon Tajikistan 2027: website
 
 > Python at the Summit. The site of the first PyCon in Tajikistan, built with Python: Django, Wagtail and HTMX.
 

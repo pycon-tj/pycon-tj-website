@@ -5,6 +5,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
+msgid "14 Rudaki Avenue"
+msgstr "хиёбони Рӯдакӣ, 14"
+
 msgid "2 or 3 sentences about you, in the third person."
 msgstr "2–3 ҷумла дар бораи худ, аз шахси сеюм."
 
@@ -21,6 +24,9 @@ msgid ""
 msgstr ""
 "25 дақиқа ва 5 дақиқа барои саволҳо. Қисми зиёди барнома маърӯзаҳоянд."
 
+msgid "26/1 Ismoili Somoni Avenue"
+msgstr "хиёбони Исмоили Сомонӣ, 26/1"
+
 msgid ""
 "30 to 60 minutes north by car. A cold mountain river, fresh air and "
 "teahouses where you eat on platforms over the water. Half a day is enough."
@@ -28,14 +34,16 @@ msgstr ""
 "30–60 дақиқа бо мошин ба шимол. Дарёи хунуки кӯҳӣ, ҳавои тоза ва чойхонаҳое,"
 " ки дар катҳои болои об хӯрок мехӯранд. Ним рӯз кифоя аст."
 
-msgid ""
-"5 minutes on anything. No proposal needed: sign up on the conference day."
+msgid "32B Bahouddinov Street, Dushanbe, Tajikistan"
+msgstr "кӯчаи Баҳоуддинов 32Б, Душанбе, Тоҷикистон"
+
+msgid "5 minutes on anything. No proposal needed: sign up at the conference."
 msgstr ""
-"5 дақиқа дар бораи ҳар чиз. Пешниҳод лозим нест: дар рӯзи конфронс номнавис "
+"5 дақиқа дар бораи ҳар чиз. Пешниҳод лозим нест: дар конфронс номнавис "
 "шавед."
 
-msgid "5 minutes, sign up on the day"
-msgstr "5 дақиқа, сабти ном дар рӯзи чорабинӣ"
+msgid "5 minutes, sign up at the conference"
+msgstr "5 дақиқа, сабти ном дар конфронс"
 
 msgid "90 minutes, hands-on"
 msgstr "90 дақиқа амалӣ"
@@ -111,6 +119,9 @@ msgstr ""
 msgid "Advanced"
 msgstr "Пешрафта"
 
+msgid "Airport"
+msgstr "Фурудгоҳ"
+
 msgid ""
 "Alif is co-hosting the first PyCon in Tajikistan together with the local "
 "Python community."
@@ -154,6 +165,12 @@ msgstr "Ариза қабул шуд. Дар давоми ду ҳафта ба �
 msgid "Apply for financial aid"
 msgstr "Барои кӯмаки молиявӣ ариза диҳед"
 
+msgid ""
+"Apply for financial aid. We give free tickets and help with travel costs."
+msgstr ""
+"Барои кӯмаки молиявӣ ариза диҳед. Мо чиптаҳои ройгон медиҳем ва бо хароҷоти "
+"сафар кӯмак мекунем."
+
 msgid "Ask before you photograph people. Most will say yes."
 msgstr "Пеш аз аксгирии одамон иҷозат пурсед. Аксарият розӣ мешаванд."
 
@@ -174,6 +191,9 @@ msgstr "Лагери асосӣ"
 
 msgid "Become a sponsor"
 msgstr "Сарпараст шавед"
+
+msgid "Become an information partner"
+msgstr "Шарики иттилоотӣ шавед"
 
 msgid "Beginner"
 msgstr "Ибтидоӣ"
@@ -196,14 +216,17 @@ msgstr "Стендҳо"
 
 msgid ""
 "Booths stand in the hall where attendees have tea and lunch, so people stop "
-"by all day. Book a booth on its own or add one to any package."
+"by on both days. Book a booth on its own or add one to any package."
 msgstr ""
 "Стендҳо дар толоре ҷойгиранд, ки иштирокчиён чой менӯшанд ва хӯроки "
-"нисфирӯзӣ мехӯранд, бинобар ин тамоми рӯз меоянд. Стендро алоҳида ё бо ҳар "
+"нисфирӯзӣ мехӯранд, бинобар ин ҳар ду рӯз меоянд. Стендро алоҳида ё бо ҳар "
 "баста гирифтан мумкин аст."
 
 msgid "Both"
 msgstr "Ҳарду"
+
+msgid "Both conference days"
+msgstr "Ҳар ду рӯзи конфронс"
 
 msgid "Bring Education Day to your school"
 msgstr "Рӯзи маорифро ба мактаби худ даъват кунед"
@@ -217,11 +240,17 @@ msgstr "Ноутбуки худро биёред. Бо коди корӣ бар�
 msgid "Buy a ticket"
 msgstr "Чипта харед"
 
+msgid "Buying, paying and refunds"
+msgstr "Харид, пардохт ва баргардонидани маблағ"
+
 msgid "Call for speakers"
 msgstr "Даъват барои маърӯзачиён"
 
 msgid "Call for volunteers"
 msgstr "Даъват барои волонтёрон"
+
+msgid "Can I give a talk?"
+msgstr "Метавонам баромад кунам?"
 
 msgid "Cannot afford a ticket or travel?"
 msgstr "Имкони пардохти чипта ё сафар надоред?"
@@ -233,12 +262,15 @@ msgstr ""
 "Маърӯзаҳо, лаҳзаҳои долон ва издиҳомро сабт кунед. Камераи худ ё телефони "
 "хуб биёред."
 
-msgid "Check the rules for your passport before you book."
-msgstr "Пеш аз хариди чипта қоидаҳоро барои шиносномаи худ санҷед."
+msgid "Check whether you need one"
+msgstr "Санҷед, ки оё ба шумо лозим аст"
 
 msgid "Choose the role you would like most and tell us when you can help."
 msgstr ""
 "Нақши дилхоҳатонро интихоб кунед ва гӯед, ки кай кӯмак карда метавонед."
+
+msgid "Citizens of many countries can stay for up to 30 days without a visa."
+msgstr "Шаҳрвандони бисёр кишварҳо метавонанд то 30 рӯз бе раводид бошанд."
 
 msgid "City you travel from"
 msgstr "Шаҳре, ки аз он меоед"
@@ -248,9 +280,6 @@ msgstr "Ҳамташкилотчӣ:"
 
 msgid "Code of Conduct"
 msgstr "Кодекси рафтор"
-
-msgid "Coming soon"
-msgstr "Ба наздикӣ"
 
 msgid ""
 "Coming to Tajikistan for the first time? Here is a short guide to Dushanbe, "
@@ -267,12 +296,6 @@ msgstr "Шарикони ҷомеа, донишгоҳҳо ва тарафдор�
 
 msgid "Community table"
 msgstr "Мизи ҷомеа"
-
-msgid "Conference day, afternoon"
-msgstr "Рӯзи конфронс, баъд аз нисфирӯзӣ"
-
-msgid "Conference day, morning"
-msgstr "Рӯзи конфронс, субҳ"
 
 msgid "Contact details"
 msgstr "Тамос"
@@ -292,6 +315,22 @@ msgstr "Сафарҳои якрӯза"
 msgid "Declined"
 msgstr "Рад шуд"
 
+msgid "Directions"
+msgstr "Чӣ тавр омадан мумкин аст"
+
+msgid "Do I need a laptop?"
+msgstr "Ноутбук лозим аст?"
+
+msgid "Do I need a visa?"
+msgstr "Ба ман раводид лозим аст?"
+
+msgid ""
+"Do you run a news site, a channel or a community? Tell your readers about "
+"PyCon Tajikistan and your logo will be here."
+msgstr ""
+"Шумо расона, канал ё ҷомеа доред? Ба хонандагони худ дар бораи PyCon "
+"Tajikistan нақл кунед, ва логотипи шумо дар ин ҷо пайдо мешавад."
+
 msgid "Download as a profile picture"
 msgstr "Ҳамчун акси профил зеркашӣ кунед"
 
@@ -310,6 +349,15 @@ msgstr "Душанбе"
 
 msgid "Dushanbe Innovation Institute"
 msgstr "Донишкадаи инноватсионии Душанбе"
+
+msgid ""
+"Dushanbe International Airport (DYU) is inside the city, about 9 km from the"
+" venue in a straight line. Take a taxi from the terminal: order in a ride "
+"app, or agree the price before you get in."
+msgstr ""
+"Фурудгоҳи байналмилалии Душанбе (DYU) дар дохили шаҳр, тақрибан 9 км аз "
+"донишкада бо хати рост ҷойгир аст. Аз терминал такси гиред: дар барнома "
+"фармоиш диҳед ё нархро пеш аз савор шудан муайян кунед."
 
 msgid ""
 "Dushanbe is a green, walkable capital with wide avenues, plane trees and "
@@ -336,11 +384,11 @@ msgid "Every attendee agrees to follow our"
 msgstr "Ҳар як иштирокчӣ розӣ мешавад, ки риоя кунад"
 
 msgid ""
-"Every ticket includes all talks and workshops, lunch, tea all day, stickers "
-"and your personal suzani badge."
+"Every ticket includes all talks and workshops, lunch and tea on both days, "
+"stickers and your personal suzani badge."
 msgstr ""
-"Ҳар чипта ҳамаи маърӯзаҳо ва семинарҳо, хӯроки нисфирӯзӣ, чой тамоми рӯз, "
-"стикерҳо ва бейҷи шахсии сӯзаниро дар бар мегирад."
+"Ҳар чипта ҳамаи маърӯзаҳо ва семинарҳо, хӯроки нисфирӯзӣ ва чой дар ҳар ду "
+"рӯз, стикерҳо ва бейҷи шахсии сӯзаниро дар бар мегирад."
 
 msgid ""
 "Everything a visitor needs: tickets, financial aid, the Code of Conduct and "
@@ -372,10 +420,11 @@ msgid "First-time speakers"
 msgstr "Барои навкорон"
 
 msgid ""
-"Five minutes, any topic, sign up on the day. Your first talk could be here."
+"Five minutes, any topic, sign up at the conference. Your first talk could be"
+" here."
 msgstr ""
-"Панҷ дақиқа, ҳар мавзӯъ, сабти ном дар рӯзи чорабинӣ. Маърӯзаи аввалини шумо"
-" метавонад ин ҷо бошад."
+"Панҷ дақиқа, ҳар мавзӯъ, сабти ном дар конфронс. Маърӯзаи аввалини шумо "
+"метавонад ин ҷо бошад."
 
 msgid "Food"
 msgstr "Таом"
@@ -414,6 +463,18 @@ msgid ""
 msgstr ""
 "Чиптаҳои ройгон ва кӯмак барои сафар ба онҳое, ки бе он омада "
 "наметавонистанд."
+
+msgid "Friday and Saturday, May 7–8, 2027"
+msgstr "Ҷумъа ва шанбе, 7–8 майи 2027"
+
+msgid "Friday, May 7"
+msgstr "Ҷумъа, 7 май"
+
+msgid "Friday, May 7, afternoon"
+msgstr "Ҷумъа, 7 май, баъд аз нисфирӯзӣ"
+
+msgid "Friday, May 7, morning"
+msgstr "Ҷумъа, 7 май, субҳ"
 
 msgid "Friends of the trail"
 msgstr "Дӯстони пайраҳа"
@@ -455,10 +516,11 @@ msgstr ""
 msgid "Headline partner. Your name at the top of the mountain."
 msgstr "Шарики асосӣ. Номи шумо дар қуллаи кӯҳ."
 
-msgid "Help set up the hall the day before and pack everything up at the end."
+msgid ""
+"Help set up the hall on Thursday, May 6, and pack everything up at the end."
 msgstr ""
-"Дар омода кардани толор як рӯз пеш ва ҷамъ кардани ҳама чиз дар охир кӯмак "
-"кунед."
+"Панҷшанбе, 6 май, дар омода кардани толор ва дар охир дар ҷамъ кардани ҳама "
+"чиз кӯмак кунед."
 
 msgid "Help start something."
 msgstr "Дар оғози чизи нав кӯмак кунед."
@@ -471,6 +533,18 @@ msgid ""
 "building."
 msgstr "Таърих ва санъат аз Суғди қадим то имрӯз дар як бинои калони муосир."
 
+msgid "Hotels"
+msgstr "Меҳмонхонаҳо"
+
+msgid "How much is a ticket?"
+msgstr "Чипта чанд пул аст?"
+
+msgid ""
+"How to find us in Dushanbe, and what to arrange if you come from abroad."
+msgstr ""
+"Чӣ тавр моро дар Душанбе ёфтан мумкин аст ва агар аз хориҷа оед, чиро бояд "
+"омода кард."
+
 msgid "How we choose"
 msgstr "Мо чӣ тавр интихоб мекунем"
 
@@ -479,11 +553,29 @@ msgstr ""
 "Чӣ тавр мо PyCon-ро дӯстона ва бехатар нигоҳ медорем ва аз куҷо кӯмак "
 "гирифтан мумкин аст."
 
+msgid "How we use your data:"
+msgstr "Мо маълумоти шуморо чӣ тавр истифода мебарем:"
+
+msgid "I am new to Python. Is it for me?"
+msgstr "Ман дар Python навкорам. Ин барои ман аст?"
+
 msgid "I need a free ticket"
 msgstr "Ба ман чиптаи ройгон лозим аст"
 
 msgid "I'd like a mentor to help me prepare"
 msgstr "Мехоҳам мураббӣ дар омодагӣ кӯмак кунад"
+
+msgid "If you need a visa, many nationalities can apply online at"
+msgstr ""
+"Агар раводид лозим бошад, шаҳрвандони бисёр кишварҳо метавонанд онро онлайн "
+"гиранд дар"
+
+msgid ""
+"If you stay longer than 10 working days, you must register with the "
+"authorities."
+msgstr ""
+"Агар шумо зиёда аз 10 рӯзи корӣ монед, бояд дар мақомоти корҳои дохилӣ ба "
+"қайд гирифта шавед."
 
 msgid ""
 "In the Varzob valley, a path climbs a side gorge to the Gusgarf waterfall. "
@@ -495,6 +587,9 @@ msgstr ""
 "сайри осони нимрӯза дар пайраҳаи сангин аст. Об, муҳофизат аз офтоб ва "
 "пойафзоли хуб гиред ва бо роҳбалади маҳаллӣ ё дӯстоне, ки роҳро медонанд, "
 "равед. Дар чати ҷомеаи мо пурсед — эҳтимол касе ҳамроҳ мешавад."
+
+msgid "Information partners"
+msgstr "Шарикони иттилоотӣ"
 
 msgid "Intended audience"
 msgstr "Барои кӣ"
@@ -510,6 +605,16 @@ msgstr "Кӯли Искандаркӯл дар заминаи кӯҳҳои ба�
 
 msgid "Iskanderkul, a mountain lake in the Fann Mountains."
 msgstr "Искандаркӯл — кӯли кӯҳӣ дар кӯҳҳои Фон."
+
+msgid ""
+"It depends on your passport. The travel page explains how to check and how "
+"to ask for an invitation letter."
+msgstr ""
+"Ин ба шиносномаи шумо вобаста аст. Дар саҳифаи сафар навишта шудааст, ки чӣ "
+"тавр санҷидан ва даъватнома хостан мумкин аст."
+
+msgid "Job title and company"
+msgstr "Вазифа ва ширкат"
 
 msgid "Join the crew"
 msgstr "Ба даста ҳамроҳ шавед"
@@ -572,10 +677,6 @@ msgstr "Менюи асосӣ"
 msgid "Make your suzani"
 msgstr "Сӯзании худро созед"
 
-msgid "Many nationalities can get an e-visa online at"
-msgstr ""
-"Шаҳрвандони бисёр кишварҳо метавонанд раводиди электрониро онлайн гиранд дар"
-
 msgid ""
 "Many of the best talks come from people who have never spoken before. Tick "
 "the box in the form and we will pair you with an experienced speaker who "
@@ -586,6 +687,12 @@ msgstr ""
 "накардаанд. Дар форма аломат гузоред ва мо шуморо бо маърӯзачии ботаҷриба "
 "шинос мекунем: ӯ дар пешниҳод, слайдҳо ва машқ кӯмак мекунад. Навкорон барои"
 " ҳамон ҷойҳо мисли дигарон рақобат мекунанд."
+
+msgid "Map: Dushanbe Innovation Institute"
+msgstr "Харита: Донишкадаи инноватсионии Душанбе"
+
+msgid "May 7–8, 2027"
+msgstr "7–8 майи 2027"
 
 msgid "Meet people you could hire."
 msgstr "Бо кормандони ояндаи худ шинос шавед."
@@ -621,11 +728,17 @@ msgstr ""
 "баъд аз конфронс бо чек бармегардонем. Кӯмак аз рӯи эҳтиёҷ аст, на аз рӯи "
 "резюме."
 
+msgid "My question is not here"
+msgstr "Саволи ман дар ин ҷо нест"
+
 msgid "National Museum of Tajikistan"
 msgstr "Осорхонаи миллии Тоҷикистон"
 
 msgid "Navruz Palace"
 msgstr "Кохи Наврӯз"
+
+msgid "Need an invitation letter?"
+msgstr "Даъватнома лозим аст?"
 
 msgid "Need help with travel costs?"
 msgstr "Барои хароҷоти сафар кӯмак лозим аст?"
@@ -639,15 +752,17 @@ msgstr "Хабарҳо"
 msgid "No experience needed. We run a short training before the conference."
 msgstr "Таҷриба лозим нест. Пеш аз конфронс омӯзиши кӯтоҳ мегузаронем."
 
-msgid "No news yet. Follow our Telegram channel to hear first."
-msgstr ""
-"Ҳоло хабаре нест. Ба канали Telegram-и мо обуна шавед, то аввал бишнавед."
+msgid "No news yet. Come back soon."
+msgstr "Ҳоло хабаре нест. Дертар боз биёед."
 
 msgid ""
 "No sales pitches: talk about what you built and learned, not about a "
 "product."
 msgstr ""
 "Бе реклама: дар бораи он чи сохтед ва омӯхтед гӯед, на дар бораи маҳсулот."
+
+msgid "No talks match this filter yet."
+msgstr "Ҳоло барои ин филтр маърӯза нест."
 
 msgid "Non"
 msgstr "Нон"
@@ -664,29 +779,36 @@ msgstr "Ҳоло дар саҳна"
 msgid "On this page"
 msgstr "Дар ин саҳифа"
 
-msgid "One day of Python, in three languages"
-msgstr "Як рӯзи Python бо се забон"
+msgid "One ticket covers both days, with lunch and tea."
+msgstr "Як чипта барои ҳар ду рӯз, бо хӯроки нисфирӯзӣ ва чой."
+
+msgid "One ticket covers both days."
+msgstr "Як чипта барои ҳар ду рӯз."
 
 msgid ""
-"One day of talks, workshops and green tea in Dushanbe. Here is everything "
-"you need as a visitor."
+"One ticket, two days, 150 participants. Student tickets are paid for by our "
+"sponsors."
 msgstr ""
-"Як рӯзи маърӯзаҳо, семинарҳо ва чойи кабуд дар Душанбе. Ин ҷо ҳама чизест, "
-"ки ба меҳмон лозим аст."
-
-msgid ""
-"One ticket, one day, a hundred new friends. Student tickets are paid for by "
-"our sponsors."
-msgstr ""
-"Як чипта, як рӯз, сад дӯсти нав. Чиптаҳои донишҷӯёнро сарпарастони мо "
+"Як чипта, ду рӯз, 150 иштирокчӣ. Чиптаҳои донишҷӯёнро сарпарастони мо "
 "пардохт мекунанд."
+
+msgid "Only for workshops."
+msgstr "Танҳо барои семинарҳо."
 
 msgid "Optional, for reviewers only: the main parts with rough minutes."
 msgstr ""
 "Ихтиёрӣ, танҳо барои баррасикунандагон: қисмҳои асосӣ бо вақти тахминӣ."
 
+msgid ""
+"Optional. JPG, PNG or WebP, up to 5 MB. We show it if your talk is accepted."
+msgstr ""
+"Ихтиёрӣ. JPG, PNG ё WebP, то 5 МБ. Агар маърӯза қабул шавад, нишон медиҳем."
+
 msgid "Optional. Not sure yet? Leave it empty."
 msgstr "Ихтиёрӣ. Ҳоло қарор накардед? Холӣ гузоред."
+
+msgid "Optional. We show it next to your talk if it is accepted."
+msgstr "Ихтиёрӣ. Агар маърӯза қабул шавад, дар паҳлӯи он нишон медиҳем."
 
 msgid ""
 "Optional: the main parts with rough minutes. Only the committee sees it."
@@ -695,8 +817,14 @@ msgstr "Ихтиёрӣ: қисмҳои асосӣ бо вақти тахминӣ
 msgid "Organization"
 msgstr "Ташкилот"
 
+msgid "Organizers"
+msgstr "Ташкилотчиён"
+
 msgid "Oshi palav"
 msgstr "Оши палав"
+
+msgid "Our partners"
+msgstr "Шарикони мо"
 
 msgid "Outline"
 msgstr "Нақша"
@@ -722,6 +850,9 @@ msgstr "Бастаҳо, стендҳо ва тарзи тамос бо ташк�
 
 msgid "Page not found"
 msgstr "Саҳифа ёфт нашуд"
+
+msgid "Participants"
+msgstr "Иштирокчиён"
 
 msgid "Pastries filled with meat and onion, baked on the wall of a clay oven."
 msgstr "Самбӯса бо гӯшт ва пиёз, ки дар девори танӯр пухта мешавад."
@@ -780,6 +911,9 @@ msgstr "Нақши дилхоҳ"
 msgid "Price on request"
 msgstr "Нарх бо дархост"
 
+msgid "Privacy policy"
+msgstr "Сиёсати махфият"
+
 msgid "Program"
 msgstr "Барнома"
 
@@ -802,6 +936,13 @@ msgstr ""
 "PyCon Tajikistan чорабиниест, ки барои ҳама бе таҳқир мегузарад. Кодекси "
 "рафторро хонед ва бифаҳмед, ки чӣ тавр дар бораи вайронкунӣ хабар диҳед."
 
+msgid ""
+"PyCon Tajikistan is organized by a team at the Dushanbe Innovation "
+"Institute, together with Alif and the local Python community."
+msgstr ""
+"PyCon Tajikistan-ро дастаи Донишкадаи инноватсионии Душанбе якҷо бо Alif ва "
+"ҷомеаи маҳаллии Python ташкил мекунад."
+
 msgid "PyCon is a trademark of the Python Software Foundation."
 msgstr "PyCon тамғаи молии Python Software Foundation мебошад."
 
@@ -821,6 +962,9 @@ msgstr ""
 
 msgid "Questions"
 msgstr "Саволҳо"
+
+msgid "Questions and answers"
+msgstr "Саволу ҷавоб"
 
 msgid "Questions before you send? Write to"
 msgstr "Савол доред? Нависед ба"
@@ -842,6 +986,9 @@ msgstr "Кодро бинед"
 
 msgid "Registration desk"
 msgstr "Мизи бақайдгирӣ"
+
+msgid "Registration rules"
+msgstr "Қоидаҳои бақайдгирӣ"
 
 msgid "Ridge"
 msgstr "Қаторкӯҳ"
@@ -875,11 +1022,20 @@ msgstr "Хиёбон ва боғи Рӯдакӣ"
 msgid "Sambusa"
 msgstr "Самбӯса"
 
+msgid "Saturday, May 8"
+msgstr "Шанбе, 8 май"
+
+msgid "Saturday, May 8, afternoon"
+msgstr "Шанбе, 8 май, баъд аз нисфирӯзӣ"
+
+msgid "Saturday, May 8, morning"
+msgstr "Шанбе, 8 май, субҳ"
+
 msgid "Say hello in Python"
 msgstr "Бо Python салом гӯед"
 
-msgid "Seats"
-msgstr "Ҷойҳо"
+msgid "Schedule"
+msgstr "Ҷадвал"
 
 msgid "See the program"
 msgstr "Барномаро бинед"
@@ -906,8 +1062,8 @@ msgstr ""
 msgid "Setup and teardown"
 msgstr "Омодасозӣ ва ҷамъоварӣ"
 
-msgid "Share the day as it happens, in Tajik, Russian or English."
-msgstr "Рӯзро ҳамон лаҳза нақл кунед — бо тоҷикӣ, русӣ ё англисӣ."
+msgid "Share the conference as it happens, in Tajik, Russian or English."
+msgstr "Конфронсро ҳамон лаҳза нақл кунед — бо тоҷикӣ, русӣ ё англисӣ."
 
 msgid "Share what you know"
 msgstr "Донистаҳои худро нақл кунед"
@@ -920,11 +1076,27 @@ msgid ""
 msgstr ""
 "Кӯтоҳ ва равшан. Гӯед, ки маърӯза дар бораи чист, на танҳо чизи ҷолиб."
 
+msgid ""
+"Short answers about tickets, languages, food, visas and talks at PyCon "
+"Tajikistan."
+msgstr ""
+"Ҷавобҳои кӯтоҳ дар бораи чиптаҳо, забонҳо, хӯрок, раводид ва маърӯзаҳои "
+"PyCon Tajikistan."
+
+msgid "Short answers to what people ask most."
+msgstr "Ҷавобҳои кӯтоҳ ба саволҳои маъмул."
+
 msgid "Short bio"
 msgstr "Тарҷумаи ҳоли мухтасар"
 
 msgid "Show your engineering."
 msgstr "Муҳандисии худро нишон диҳед."
+
+msgid ""
+"Shown under your name in the program. Students can write their university."
+msgstr ""
+"Дар барнома зери номи шумо нишон дода мешавад. Донишҷӯён метавонанд "
+"донишгоҳи худро нависанд."
 
 msgid "Skip to content"
 msgstr "Гузариш ба мундариҷа"
@@ -948,6 +1120,9 @@ msgstr "Кӯмак ба маърӯзачиён"
 msgid "Speakers"
 msgstr "Маърӯзачиён"
 
+msgid "Speakers and talks"
+msgstr "Маърӯзачиён ва маърӯзаҳо"
+
 msgid "Sponsor"
 msgstr "Сарпарастӣ"
 
@@ -967,12 +1142,9 @@ msgstr "Сарпарастон ва намоишгарон"
 msgid "Sponsors keep it open to everyone"
 msgstr "Сарпарастон PyCon-ро барои ҳама дастрас мекунанд"
 
-msgid ""
-"Sponsors keep tickets affordable and help students attend. Higher support, "
-"higher ledge."
+msgid "Sponsors keep tickets affordable and help students attend."
 msgstr ""
-"Сарпарастон чиптаҳоро арзон нигоҳ медоранд ва ба донишҷӯён кӯмак мекунанд. "
-"Дастгирии бештар, зинаи баландтар."
+"Сарпарастон чиптаҳоро арзон нигоҳ медоранд ва ба донишҷӯён кӯмак мекунанд."
 
 msgid "Sponsorship"
 msgstr "Сарпарастӣ"
@@ -992,15 +1164,8 @@ msgstr "Донишҷӯӣ"
 msgid "Student exhibition"
 msgstr "Намоишгоҳи донишҷӯён"
 
-msgid ""
-"Student, personal and supporter tickets. Every ticket includes lunch and tea"
-" all day."
-msgstr ""
-"Чиптаҳои донишҷӯӣ, шахсӣ ва дастгирӣ. Ҳар чипта хӯроки нисфирӯзӣ ва чойро "
-"тамоми рӯз дар бар мегирад."
-
 msgid "Submit a talk"
-msgstr "Маъруза пешниҳод кунед"
+msgstr "Фиристодани маърӯза"
 
 msgid "Summit"
 msgstr "Қулла"
@@ -1038,6 +1203,12 @@ msgstr ""
 msgid "Tajik, Russian and English"
 msgstr "Тоҷикӣ, русӣ ва англисӣ"
 
+msgid ""
+"Tajik, Russian and English. The program shows the language of each talk."
+msgstr ""
+"Бо тоҷикӣ, русӣ ва англисӣ. Забони ҳар маърӯза дар барнома нишон дода "
+"шудааст."
+
 msgid "Tajik, Russian or English"
 msgstr "Тоҷикӣ, русӣ ё англисӣ"
 
@@ -1065,12 +1236,6 @@ msgstr "Маърузаҳо"
 
 msgid "Talks and workshops, filtered by language and level."
 msgstr "Маърӯзаҳо ва семинарҳо бо филтр аз рӯи забон ва сатҳ."
-
-msgid ""
-"Talks appear here after the call for talks closes. Want to be on this list?"
-msgstr ""
-"Маърӯзаҳо баъд аз анҷоми қабули пешниҳодҳо дар ин ҷо пайдо мешаванд. Мехоҳед"
-" дар ин рӯйхат бошед?"
 
 msgid "Talks in Tajik, Russian and English"
 msgstr "Маърузаҳо бо забонҳои тоҷикӣ, русӣ ва англисӣ"
@@ -1118,6 +1283,15 @@ msgstr ""
 "нависед ба"
 
 msgid ""
+"Tell us your full name, your citizenship and your travel dates. Please do "
+"not send a passport scan: we will tell you what else is needed. Write early,"
+" because visas take time."
+msgstr ""
+"Ному насаб, шаҳрвандӣ ва санаҳои сафарро нависед. Нусхаи шиносномаро "
+"нафиристед: мо мегӯем, ки боз чӣ лозим аст. Пешакӣ нависед, зеро гирифтани "
+"раводид вақт мегирад."
+
+msgid ""
 "Thank you! We'll send the prospectus and reply within three working days."
 msgstr ""
 "Ташаккур! Мо проспектро мефиристем ва дар давоми се рӯзи корӣ ҷавоб медиҳем."
@@ -1133,6 +1307,12 @@ msgstr ""
 "почтаатон менависем."
 
 msgid ""
+"The Dushanbe Innovation Institute team behind the first PyCon in Tajikistan."
+msgstr ""
+"Дастаи Донишкадаи инноватсионии Душанбе, ки аввалин PyCon дар Тоҷикистонро "
+"мегузаронад."
+
+msgid ""
 "The Rohat teahouse on Rudaki Avenue, with tall columns and a tiled panel on "
 "its wall"
 msgstr ""
@@ -1142,15 +1322,26 @@ msgstr ""
 msgid "The Varzob gorge, less than an hour north of the city."
 msgstr "Дараи Варзоб — камтар аз як соат дар шимоли шаҳр."
 
+msgid "The address, a map, the airport, hotels and visa invitation letters."
+msgstr "Суроға, харита, фурудгоҳ, меҳмонхонаҳо ва даъватномаҳо барои раводид."
+
 msgid "The arched facade of Mehrgon market in Dushanbe"
 msgstr "Пештоқи равоқдори бозори Меҳргон дар Душанбе"
 
 msgid "The best talks happen between talks, over a cup of green tea."
 msgstr "Беҳтарин суҳбатҳо дар байни маърӯзаҳо, бо пиёлаи чойи кабуд мешаванд."
 
-msgid "The capital. The first PyCon in Tajikistan opens here soon."
+msgid "The capital. The first PyCon in Tajikistan opens here in May 2027."
 msgstr ""
-"Пойтахт. Ба наздикӣ дар ин ҷо аввалин PyCon дар Тоҷикистон кушода мешавад."
+"Пойтахт. Моҳи майи 2027 дар ин ҷо аввалин PyCon дар Тоҷикистон кушода "
+"мешавад."
+
+msgid ""
+"The conference address in Dushanbe, a map, the airport, hotels and visa "
+"invitation letters."
+msgstr ""
+"Суроғаи конфронс дар Душанбе, харита, фурудгоҳ, меҳмонхонаҳо ва даъватномаҳо"
+" барои раводид."
 
 msgid ""
 "The currency is the Tajik somoni (TJS). Carry cash: cards work in hotels and"
@@ -1160,9 +1351,6 @@ msgstr ""
 "меҳмонхонаҳо ва мағозаҳои калон қабул мекунанд, банкоматҳо дар марказ "
 "ҳастанд."
 
-msgid "The day before, for setup"
-msgstr "Як рӯз пеш, барои омодасозӣ"
-
 msgid ""
 "The first PyCon in Tajikistan is run by volunteers. Give a few hours and get"
 " a free ticket, a crew T-shirt and a story about how it all started."
@@ -1171,11 +1359,25 @@ msgstr ""
 " ва чиптаи ройгон, футболкаи даста ва қиссае дар бораи оғози ин ҳама гиред."
 
 msgid ""
-"The first PyCon in Tajikistan. One day of talks, workshops and friends in "
+"The first PyCon in Tajikistan. Two days of talks, workshops and friends in "
 "Dushanbe."
 msgstr ""
-"Нахустин PyCon дар Тоҷикистон. Як рӯзи маърӯзаҳо, семинарҳо ва дӯстон дар "
+"Аввалин PyCon дар Тоҷикистон. Ду рӯзи маърӯзаҳо, семинарҳо ва дӯстон дар "
 "Душанбе."
+
+msgid ""
+"The institute hosts the conference. It is the first higher education "
+"institution in Tajikistan that teaches fully in English."
+msgstr ""
+"Донишкада мизбони конфронс аст. Ин аввалин муассисаи таҳсилоти олӣ дар "
+"Тоҷикистон аст, ки пурра бо забони англисӣ таълим медиҳад."
+
+msgid ""
+"The institute is in the west of the city. The easiest way is a taxi: show "
+"the driver the address above, or open the map in your ride app."
+msgstr ""
+"Донишкада дар ғарби шаҳр ҷойгир аст. Роҳи осонтарин такси аст: суроғаи "
+"болоро ба ронанда нишон диҳед ё харитаро дар барнома кушоед."
 
 msgid ""
 "The main street. Walk it in the evening, when the fountains are on and "
@@ -1191,14 +1393,14 @@ msgstr ""
 "Таоми миллӣ: фатир дар қурут — шӯрбои шӯри аз ҷурғоти хушк, бо пиёз ва "
 "сабзавот. Аз табақи чӯбии умумӣ бо даст мехӯранд."
 
+msgid "The photo is too large. Choose one under 5 MB."
+msgstr "Акс хеле калон аст. Файли камтар аз 5 МБ интихоб кунед."
+
 msgid "The program committee reads every proposal."
 msgstr "Кумитаи барнома ҳар як пешниҳодро мехонад."
 
-msgid "The program is on its way"
-msgstr "Барнома дар роҳ аст"
-
-msgid "The whole conference day"
-msgstr "Тамоми рӯзи конфронс"
+msgid "The team"
+msgstr "Даста"
 
 msgid "Then we publish the program."
 msgstr "Баъд мо барномаро нашр мекунем."
@@ -1223,19 +1425,52 @@ msgstr ""
 msgid "This site runs on Django."
 msgstr "Ин сомона бо Django кор мекунад."
 
-msgid "Ticket sales open soon. Follow our Telegram channel to hear first."
-msgstr ""
-"Фурӯши чипта ба наздикӣ оғоз мешавад. Ба канали Telegram обуна шавед, то "
-"аввал бишнавед."
+msgid "Thursday, May 6, for setup"
+msgstr "Панҷшанбе, 6 май, барои омодасозӣ"
+
+msgid "Ticket"
+msgstr "Чипта"
 
 msgid "Tickets"
 msgstr "Чиптаҳо"
+
+msgid ""
+"Tickets are not on sale yet. We will publish the sale date, the ways to pay "
+"and the refund rules here before sales open."
+msgstr ""
+"Чиптаҳо ҳоло фурӯхта намешаванд. Пеш аз оғози фурӯш мо дар ин ҷо сана, "
+"тарзҳои пардохт ва қоидаҳои баргардонидани маблағро нашр мекунем."
+
+msgid ""
+"Tickets are not on sale yet. We will publish the sale date, the ways to pay "
+"and the refund rules on the Tickets page before sales open."
+msgstr ""
+"Чиптаҳо ҳоло фурӯхта намешаванд. Пеш аз оғози фурӯш мо сана, тарзҳои пардохт"
+" ва қоидаҳои баргардонидани маблағро дар саҳифаи «Чиптаҳо» нашр мекунем."
 
 msgid "Tickets, financial aid and a guide to Tajikistan."
 msgstr "Чиптаҳо, кӯмаки молиявӣ ва роҳнамо дар бораи Тоҷикистон."
 
 msgid "Title"
 msgstr "Сарлавҳа"
+
+msgid "Two days of Python, in three languages"
+msgstr "Ду рӯзи Python бо се забон"
+
+msgid ""
+"Two days of talks, workshops and green tea in Dushanbe. Here is everything "
+"you need as a visitor."
+msgstr ""
+"Ду рӯзи маърӯзаҳо, семинарҳо ва чойи кабуд дар Душанбе. Ин ҷо ҳама чизест, "
+"ки ба меҳмон лозим аст."
+
+msgid ""
+"Two large hotels in the centre. We have no booking deal with them, so "
+"compare prices. Smaller hotels and hostels are on the usual booking sites."
+msgstr ""
+"Ду меҳмонхонаи калон дар марказ. Мо бо онҳо шартҳои махсус надорем, пас "
+"нархҳоро муқоиса кунед. Меҳмонхонаҳои хурд ва хостелҳо дар сомонаҳои маъмули"
+" банд кардан ҳастанд."
 
 msgid ""
 "Type your name. Python weaves a rosette that belongs only to you. The same "
@@ -1244,14 +1479,23 @@ msgstr ""
 "Номи худро нависед. Python гуле мебофад, ки танҳо аз они шумост. Ҳамин нақш "
 "дар бейҷи шумо чоп мешавад."
 
+msgid "Use a JPG, PNG or WebP photo."
+msgstr "Аксро дар формати JPG, PNG ё WebP бор кунед."
+
 msgid "Valley"
 msgstr "Водӣ"
 
 msgid "Varzob gorge"
 msgstr "Дараи Варзоб"
 
-msgid "Visa"
-msgstr "Раводид"
+msgid "Venue"
+msgstr "Макон"
+
+msgid "Venue and travel"
+msgstr "Макон ва сафар"
+
+msgid "Visa and invitation letters"
+msgstr "Раводид ва даъватномаҳо"
 
 msgid "Visitors"
 msgstr "Меҳмонон"
@@ -1276,11 +1520,8 @@ msgid "Waiting list"
 msgstr "Рӯйхати интизорӣ"
 
 msgid ""
-"Want to give a 5-minute lightning talk? Sign up at the registration desk on "
-"the day."
-msgstr ""
-"Мехоҳед маърӯзаи 5-дақиқаӣ кунед? Дар рӯзи конфронс дар мизи бақайдгирӣ "
-"номнавис шавед."
+"Want to give a 5-minute lightning talk? Sign up at the registration desk."
+msgstr "Мехоҳед маърӯзаи 5-дақиқаӣ кунед? Дар мизи бақайдгирӣ номнавис шавед."
 
 msgid ""
 "Warm and sunny, often 20 to 30 °C in the day. Bring a jacket for the "
@@ -1317,6 +1558,9 @@ msgstr ""
 "Мо Python-ро ба мактабҳо ва донишгоҳҳо мебарем: барномаҳои аввал, роботҳои "
 "хурд ва машғулият барои муаллимон оид ба таълими Python."
 
+msgid "We will introduce the people on the team here soon."
+msgstr "Ба наздикӣ дар ин ҷо шуморо бо аъзои даста шинос мекунем."
+
 msgid "We write to every speaker by"
 msgstr "Ба ҳар як маърӯзачӣ то"
 
@@ -1333,6 +1577,18 @@ msgstr ""
 "Иштирокчиёнро пешвоз гиред, чиптаҳоро санҷед ва бейҷ диҳед. Шуморо ҳама "
 "аввал мебинанд."
 
+msgid "What if I cannot afford it?"
+msgstr "Агар имкони харидан надошта бошам, чӣ?"
+
+msgid "What language are the talks in?"
+msgstr "Маърӯзаҳо бо кадом забонанд?"
+
+msgid ""
+"What personal data this site collects, why, and how to have it deleted."
+msgstr ""
+"Сомона кадом маълумоти шахсиро ҷамъ мекунад, барои чӣ ва чӣ тавр онро нест "
+"кардан мумкин аст."
+
 msgid "What to send"
 msgstr "Чӣ фиристодан лозим"
 
@@ -1341,6 +1597,12 @@ msgstr "Шунавандагон чӣ меомӯзанд? 2–5 ҷумла. Ин
 
 msgid "When"
 msgstr "Кай"
+
+msgid "When and where is it?"
+msgstr "Кай ва дар куҷо мешавад?"
+
+msgid "When can I buy a ticket, and how do I pay?"
+msgstr "Чиптаро кай харидан мумкин аст ва чӣ тавр пардохт мекунам?"
 
 msgid "When can you help?"
 msgstr "Кай кӯмак карда метавонед?"
@@ -1377,6 +1639,9 @@ msgstr "Семинарҳои амалӣ"
 msgid "Write to"
 msgstr "Нависед ба"
 
+msgid "Yes, also if it is your first one."
+msgstr "Бале, ҳатто агар ин маърӯзаи аввалини шумо бошад."
+
 msgid "You can send up to three proposals."
 msgstr "То се пешниҳод фиристодан мумкин аст."
 
@@ -1397,27 +1662,35 @@ msgid ""
 "Your email, and a phone number or Telegram so we can reach you quickly."
 msgstr "Почтаи шумо ва телефон ё Telegram, то зуд тамос гирем."
 
-msgid "Your logo here"
-msgstr "Логотипи шумо дар ин ҷо"
-
 msgid "Your name"
 msgstr "Номи шумо"
+
+msgid "Your photo"
+msgstr "Акси шумо"
 
 msgid "Your suzani"
 msgstr "Сӯзании шумо"
 
+msgid "Your talk could be here. Send your proposal by %(date)s."
+msgstr ""
+"Дар ин ҷо маърӯзаи шумо буда метавонад. Пешниҳоди худро то %(date)s "
+"фиристед."
+
 msgid "home"
 msgstr "саҳифаи асосӣ"
+
+msgid "somoni"
+msgstr "сомонӣ"
 
 msgid "whether the proposal is accepted or not."
 msgstr "ҷавоб менависем, новобаста ба он ки пешниҳод қабул шуд ё не."
 
 msgid ""
 "“Hello, world” in Tajik. The first PyCon in Tajikistan: talks, workshops and"
-" green tea for 100 Pythonistas in Dushanbe."
+" green tea for 150 participants in Dushanbe."
 msgstr ""
-"Аввалин PyCon дар Тоҷикистон: маърӯзаҳо, семинарҳо ва чойи кабуд барои 100 "
-"барномасози Python дар Душанбе."
+"Аввалин PyCon дар Тоҷикистон: маърӯзаҳо, семинарҳо ва чойи кабуд барои 150 "
+"иштирокчӣ дар Душанбе."
 
 msgid "%(days)s day to go"
 msgid_plural "%(days)s days to go"

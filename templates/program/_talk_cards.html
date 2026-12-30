@@ -1,0 +1,22 @@
+{% load i18n %}
+<ul class="talk-cards">
+  {% for talk in cards %}
+    <li><a class="talk-card" href="{% url 'talk' talk.slug %}">
+      {% with talk.speakers.all as people %}
+        <span class="face">{% if people.0.picture %}<img src="{{ people.0.picture }}" alt="" width="128" height="128" loading="lazy">{% endif %}</span>
+        <span class="talk-who">
+          {% for person in people %}<strong>{{ person.name }}</strong>{% if person.job %}<span>{{ person.job }}</span>{% endif %}{% endfor %}
+        </span>
+      {% endwith %}
+      <h3 lang="{{ talk.language }}">{{ talk.title }}</h3>
+      <span class="talk-tags">{% if talk.kind != "talk" %}<span class="tag">{{ talk.get_kind_display }}</span> {% endif %}<span class="tag" lang="{{ talk.language }}">{{ talk.get_language_display }}</span></span>
+    </a></li>
+  {% endfor %}
+  {% for slot in empty_cards %}
+    <li class="talk-card talk-card-empty">
+      <span class="face" aria-hidden="true"></span>
+      <p>{{ event.cfp_invite }}</p>
+      <a class="btn btn-ink btn-card" href="{% url 'speak' %}">{% translate "Submit a talk" %}</a>
+    </li>
+  {% endfor %}
+</ul>

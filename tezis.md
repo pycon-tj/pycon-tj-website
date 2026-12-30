@@ -1,4 +1,4 @@
-# PyCon Tajikistan 2026 — Tezis (Key Messages and Page Copy)
+# PyCon Tajikistan 2027 — Tezis (Key Messages and Page Copy)
 
 > The words of the site. What we say, how we say it, and the text for each section in TJ / RU / EN.
 > **All Tajik and Russian text is a draft. A native speaker must proofread it before launch.**
@@ -28,7 +28,7 @@ Alternative lines for social posts and banners:
 
 ## 3. Six core messages (tezis)
 
-1. **It's the first.** PyCon Tajikistan 2026 is the first PyCon in the country. Being there means being part of the story from the start.
+1. **It's the first.** PyCon Tajikistan 2027 is the first PyCon in the country. Being there means being part of the story from the start.
 2. **It's for everyone.** Students, beginners, teachers, professionals. No one is "too new" to come.
 3. **It's practical.** Real talks, hands-on workshops, real projects by local students. You leave knowing something new.
 4. **It's ours, and global.** Talks in Tajik, Russian and English. Local speakers next to guests from abroad.
@@ -47,11 +47,12 @@ Alternative lines for social posts and banners:
 
 | Item | Value |
 |------|-------|
-| Name | PyCon Tajikistan 2026 *(provisional until PSF approval)* |
-| Date | 12 December 2026 *(to be confirmed)* |
+| Name | PyCon Tajikistan 2027 *(provisional until PSF approval)* |
+| Date | Friday and Saturday, May 7–8, 2027 |
 | City | Dushanbe |
 | Venue | Conference Hall, Dushanbe Innovation Institute |
-| Size | 100 attendees |
+| Size | 150 participants |
+| Ticket | 499 somoni for both days |
 | Languages | Tajik, Russian, English |
 | Format | Talks, workshops, lightning talks, student exhibition, networking. Education Day *(optional)* |
 
@@ -59,14 +60,14 @@ Alternative lines for social posts and banners:
 
 ### 6.1 Home: hero
 - **Headline:** Python at the Summit
-- **Sub:** The first PyCon in Tajikistan. One day of talks, workshops and friends in Dushanbe.
-- **Meta line:** 12 December 2026 · Dushanbe Innovation Institute
+- **Sub:** The first PyCon in Tajikistan. Two days of talks, workshops and friends in Dushanbe.
+- **Meta line:** May 7–8, 2027 · Dushanbe Innovation Institute
 - **Countdown:** "{N} days to the summit"
 - **Buttons:** Get a ticket · Submit a talk
 
 ### 6.2 Home: base camp (why come)
 - **1st:** the first PyCon in Tajikistan
-- **100:** Pythonistas in one hall
+- **150:** Pythonistas in one hall
 - **3:** languages on stage: Tajik, Russian, English
 - Text: PyCon is a worldwide family of community conferences about the Python language. Now it has a home in Tajikistan. Come to learn, share what you built, and meet the people who will build Tajikistan's tech future with you.
 
@@ -95,7 +96,7 @@ Alternative lines for social posts and banners:
 
 ### 6.7 Home: summit (tickets)
 - **Title:** You made it to the summit.
-- **Text:** One ticket, one day, a hundred new friends. Student tickets are subsidised by our sponsors.
+- **Text:** One ticket, two days, 150 new friends. Student tickets are subsidised by our sponsors.
 - **Pay it forward:** "Add a donation to give a free ticket to a student who can't afford one."
 
 ### 6.8 Speak (call for proposals)

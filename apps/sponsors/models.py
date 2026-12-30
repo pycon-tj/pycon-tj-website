@@ -20,6 +20,16 @@ class Tier(models.Model):
     def __str__(self) -> str:
         return self.name
 
+    @classmethod
+    def with_sponsors(cls) -> models.QuerySet["Tier"]:
+        """Only the levels that have someone to show, with those sponsors in tier.active."""
+        active = Sponsor.objects.filter(is_active=True)
+        return (
+            cls.objects.filter(sponsors__in=active)
+            .distinct()
+            .prefetch_related(models.Prefetch("sponsors", queryset=active, to_attr="active"))
+        )
+
 
 class Sponsor(models.Model):
     name = models.CharField(max_length=120)
@@ -32,6 +42,23 @@ class Sponsor(models.Model):
 
     class Meta:
         ordering = ["-tier__order", "order", "name"]
+
+    def __str__(self) -> str:
+        return self.name
+
+
+class InfoPartner(models.Model):
+    """Media or community that spreads the word. Its own row of logos on the home page."""
+
+    name = models.CharField(max_length=120)
+    logo = models.ImageField(upload_to="partners/", blank=True, help_text="PNG or WebP.")
+    url = models.URLField(help_text="Website, or a channel such as https://t.me/name.")
+    order = models.PositiveSmallIntegerField(default=0)
+    is_active = models.BooleanField(default=True)
+
+    class Meta:
+        ordering = ["order", "name"]
+        verbose_name = "information partner"
 
     def __str__(self) -> str:
         return self.name

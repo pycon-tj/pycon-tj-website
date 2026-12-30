@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load static i18n suzani_tags %}
+{% load static i18n suzani_tags event_tags %}
 {% block body_class %}home{% endblock %}
 
 {% block content %}
@@ -12,15 +12,11 @@
     <p class="hero-code" aria-hidden="true"><span class="p">&gt;&gt;&gt;</span> <span data-type>print("Салом, ҷаҳон!")</span><i class="caret"></i></p>
     <h1 class="hero-title">
       <span class="hello" lang="tg" data-hello>Салом,<br>ҷаҳон!</span>
-      <span class="hero-name">PyCon Tajikistan 2026</span>
+      <span class="hero-name">PyCon Tajikistan 2027</span>
     </h1>
-    <p class="hero-sub">{% translate "“Hello, world” in Tajik. The first PyCon in Tajikistan: talks, workshops and green tea for 100 Pythonistas in Dushanbe." %}</p>
+    <p class="hero-sub">{% translate "“Hello, world” in Tajik. The first PyCon in Tajikistan: talks, workshops and green tea for 150 participants in Dushanbe." %}</p>
     <ul class="hero-facts">
-      {% if event.start_dt %}
-        <li><time datetime="{{ event.start }}">{{ event.start_dt|date:"j F Y" }}</time></li>
-      {% else %}
-        <li>{% translate "Coming soon" %}</li>
-      {% endif %}
+      <li><time datetime="{{ event.start }}">{{ event.dates }}</time></li>
       <li>{% translate "Dushanbe Innovation Institute" %}</li>
       {% if days_left %}
         <li>{% blocktranslate count days=days_left %}{{ days }} day to go{% plural %}{{ days }} days to go{% endblocktranslate %}</li>
@@ -41,8 +37,8 @@
     <figure class="chapter-art chapter-tower" data-draw>{% include "pages/_tower.svg.html" %}</figure>
     <div class="wrap chapter-copy">
       <h2 class="chapter-title" lang="tg">Душанбе</h2>
-      <p>{% translate "The capital. The first PyCon in Tajikistan opens here soon." %}</p>
-      <a class="link link-light" href="{% url 'explore' %}">{% translate "Plan your visit" %}</a>
+      <p>{% translate "The capital. The first PyCon in Tajikistan opens here in May 2027." %}</p>
+      <a class="link link-light" href="{% url 'travel' %}">{% translate "Plan your visit" %}</a>
     </div>
   </article>
 </section>
@@ -64,7 +60,7 @@
 <section class="day" id="program">
   <div class="wrap day-grid">
     <div class="day-head">
-      <h2>{% translate "One day of Python, in three languages" %}</h2>
+      <h2>{% translate "Two days of Python, in three languages" %}</h2>
       <p class="lead">{% translate "PyCon is a worldwide family of community conferences about Python. Now it has a home in Tajikistan." %}</p>
     </div>
     <div>
@@ -73,7 +69,7 @@
       <li><h3>{% translate "Workshops" %}</h3><p>{% translate "Bring your laptop. Leave with working code." %}</p></li>
       <li><h3>{% translate "Tea and conversations" %}</h3><p>{% translate "The best talks happen between talks, over a cup of green tea." %}</p></li>
       <li><h3>{% translate "Student exhibition" %}</h3><p>{% translate "Robots, AI demos and apps made by students from Tajikistan." %}</p></li>
-      <li><h3>{% translate "Lightning talks" %}</h3><p>{% translate "Five minutes, any topic, sign up on the day. Your first talk could be here." %}</p></li>
+      <li><h3>{% translate "Lightning talks" %}</h3><p>{% translate "Five minutes, any topic, sign up at the conference. Your first talk could be here." %}</p></li>
     </ul>
     <p class="day-foot">
       <span>{% translate "Talks in Tajik, Russian and English" %}</span>
@@ -97,7 +93,7 @@
 <pre><span class="p">&gt;&gt;&gt;</span> print("Салом, ҷаҳон!")
 Салом, ҷаҳон!
 <span class="p">&gt;&gt;&gt;</span> pycon_tj.when()
-'Coming soon, Dushanbe'</pre>
+'May 7–8, 2027, Dushanbe'</pre>
       </div>
       <div class="terminal-canvas" data-canvas></div>
       <form class="terminal-input" data-form>
@@ -119,13 +115,21 @@
       <dl class="formats">
         <div><dt>{% translate "Talk" %}</dt><dd>{% translate "25 minutes and 5 for questions" %}</dd></div>
         <div><dt>{% translate "Workshop" %}</dt><dd>{% translate "90 minutes, hands-on" %}</dd></div>
-        <div><dt>{% translate "Lightning talk" %}</dt><dd>{% translate "5 minutes, sign up on the day" %}</dd></div>
+        <div><dt>{% translate "Lightning talk" %}</dt><dd>{% translate "5 minutes, sign up at the conference" %}</dd></div>
       </dl>
       <p>{% translate "Talks in Tajik, Russian or English. First time speaking? We'll pair you with a mentor." %}</p>
-      <p class="soon">{% translate "Proposals close" %} {{ event.cfp_deadline_dt|date:"j F Y" }}</p>
+      <p class="soon">{% translate "Proposals close" %} {{ event.cfp_deadline_dt|longdate }}</p>
       <a class="btn btn-ink" href="{% url 'speak' %}">{% translate "Read the call for speakers" %}</a>
     </div>
     <div class="medallion" aria-hidden="true">{% rosette "speaker" 480 %}</div>
+  </div>
+</section>
+
+{# ── Speakers and talks: empty cards invite a proposal until talks arrive ── #}
+<section class="showcase" id="talks">
+  <div class="wrap">
+    <h2>{% translate "Speakers and talks" %}</h2>
+    {% include "program/_talk_cards.html" %}
   </div>
 </section>
 
@@ -145,24 +149,41 @@
   <div class="wrap">
     <div class="sponsors-head">
       <h2>{% translate "Sponsors keep it open to everyone" %}</h2>
-      <p class="lead">{% translate "Sponsors keep tickets affordable and help students attend. Higher support, higher ledge." %}</p>
-      <p class="cohost-line">{% translate "Co-hosted with" %} <a href="{{ event.cohost.url }}" rel="noopener">{{ event.cohost.name }}</a></p>
+      <p class="lead">{% translate "Sponsors keep tickets affordable and help students attend." %}</p>
     </div>
+    {% include "sponsors/_partners.html" %}
+    {% if tiers %}
     <div class="ledges">
       {% for tier in tiers %}
         <div class="ledge" style="--step: {{ forloop.counter0 }}">
-          <p class="ledge-name">{{ tier.name }}</p>
+          <p class="ledge-name">{% translate tier.name %}</p>
           <div class="ledge-logos">
-            {% for sponsor in tier.sponsors.all %}{% if sponsor.is_active %}
+            {% for sponsor in tier.active %}
               <a href="{{ sponsor.url|default:'#' }}" rel="noopener">{% if sponsor.logo %}<img src="{{ sponsor.logo.url }}" alt="{{ sponsor.name }}">{% else %}{{ sponsor.name }}{% endif %}</a>
-            {% endif %}{% empty %}
-              <span class="ledge-free">{% translate "Your logo here" %}</span>
             {% endfor %}
           </div>
         </div>
       {% endfor %}
     </div>
+    {% endif %}
     <a class="btn btn-ink" href="{% url 'sponsors' %}">{% translate "Become a sponsor" %}</a>
+  </div>
+</section>
+
+{# ── Information partners ────────────────────────────────────────── #}
+<section class="info-partners" id="information-partners">
+  <div class="wrap">
+    <h2>{% translate "Information partners" %}</h2>
+    {% if info_partners %}
+      <ul class="logo-row">
+        {% for partner in info_partners %}
+          <li><a class="logo-tile" href="{{ partner.url }}" rel="noopener">{% if partner.logo %}<img src="{{ partner.logo.url }}" alt="{{ partner.name }}" height="56">{% else %}<span class="logo-name">{{ partner.name }}</span>{% endif %}</a></li>
+        {% endfor %}
+      </ul>
+    {% else %}
+      <p class="lead">{% translate "Do you run a news site, a channel or a community? Tell your readers about PyCon Tajikistan and your logo will be here." %}</p>
+      <a class="btn btn-ink" href="mailto:hello@pycon.tj?subject=Information%20partner">{% translate "Become an information partner" %}</a>
+    {% endif %}
   </div>
 </section>
 
@@ -171,7 +192,7 @@
   <div class="scene" data-scene="night" aria-hidden="true">{% scene "night" %}<canvas class="snowfall" data-snow></canvas></div>
   <div class="wrap close-copy">
     <h2 class="welcome" lang="tg">Хуш омадед!</h2>
-    <p class="lead">{% translate "One ticket, one day, a hundred new friends. Student tickets are paid for by our sponsors." %}</p>
+    <p class="lead">{% translate "One ticket, two days, 150 participants. Student tickets are paid for by our sponsors." %}</p>
     <div class="hero-actions">
       <a class="btn btn-sun" href="{% url 'tickets' %}">{% translate "Get a ticket" %}</a>
       <a class="btn btn-ghost" href="{% url 'aid' %}">{% translate "Apply for financial aid" %}</a>

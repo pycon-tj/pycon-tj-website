@@ -1,7 +1,7 @@
 [project]
 name = "pycon-tj"
 version = "0.1.0"
-description = "Website of PyCon Tajikistan 2026, built with Django and Wagtail."
+description = "Website of PyCon Tajikistan 2027, built with Django and Wagtail."
 requires-python = ">=3.13"
 dependencies = [
     "dj-database-url>=3.1.2",

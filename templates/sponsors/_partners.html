@@ -1,0 +1,6 @@
+{% load static %}
+<ul class="logo-row">
+  {% for partner in event.partners %}
+    <li>{% if partner.url %}<a class="logo-tile" href="{{ partner.url }}" rel="noopener">{% else %}<span class="logo-tile">{% endif %}{% if partner.logo %}<img src="{% static partner.logo %}" alt="{{ partner.name }}" height="56">{% else %}<span class="logo-name">{{ partner.name }}</span>{% endif %}{% if partner.url %}</a>{% else %}</span>{% endif %}</li>
+  {% endfor %}
+</ul>

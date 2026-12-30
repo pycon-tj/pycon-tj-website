@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load i18n suzani_tags %}
+{% load i18n suzani_tags event_tags %}
 {% block title %}{% translate "Call for speakers" %} | PyCon Tajikistan{% endblock %}
 {% block description %}{% translate "Speak at the first PyCon in Tajikistan: talk formats, languages, deadline and how to send a proposal. First-time speakers welcome." %}{% endblock %}
 {% block content %}
@@ -13,8 +13,8 @@
   </header>
 
   <dl class="facts">
-    <div><dt>{% translate "Proposals close" %}</dt><dd>{{ event.cfp_deadline_dt|date:"j F Y" }}</dd></div>
-    <div><dt>{% translate "You hear back by" %}</dt><dd>{{ event.cfp_decisions_dt|date:"j F Y" }}</dd></div>
+    <div><dt>{% translate "Proposals close" %}</dt><dd>{{ event.cfp_deadline_dt|longdate }}</dd></div>
+    <div><dt>{% translate "You hear back by" %}</dt><dd>{{ event.cfp_decisions_dt|longdate }}</dd></div>
     <div><dt>{% translate "Languages" %}</dt><dd>{% translate "Tajik, Russian or English" %}</dd></div>
     <div><dt>{% translate "Formats" %}</dt><dd>{% translate "Talk or workshop" %}</dd></div>
   </dl>
@@ -33,7 +33,7 @@
     <dl class="formats">
       <div><dt>{% translate "Talk" %}</dt><dd>{% translate "25 minutes, then 5 minutes for questions. Most of the program is talks." %}</dd></div>
       <div><dt>{% translate "Workshop" %}</dt><dd>{% translate "90 minutes, hands-on. Attendees bring laptops, so tell us what they should install first." %}</dd></div>
-      <div><dt>{% translate "Lightning talk" %}</dt><dd>{% translate "5 minutes on anything. No proposal needed: sign up on the conference day." %}</dd></div>
+      <div><dt>{% translate "Lightning talk" %}</dt><dd>{% translate "5 minutes on anything. No proposal needed: sign up at the conference." %}</dd></div>
     </dl>
     <p>{% translate "Give your talk in Tajik, Russian or English, whichever you speak best. Slides in English help guests from abroad follow along, but they are not required." %}</p>
     <p>{% translate "Any Python topic is welcome: web, data and machine learning, education, science, automation, testing, Python in Tajik and other local languages, and stories from your community or your first open-source contribution." %}</p>
@@ -51,6 +51,7 @@
       <div><dt>{% translate "Abstract" %}</dt><dd>{% translate "2 to 5 sentences on what people will learn. This goes in the program." %}</dd></div>
       <div><dt>{% translate "Intended audience" %}</dt><dd>{% translate "Who it is for, their level, and what they should already know." %}</dd></div>
       <div><dt>{% translate "Short bio" %}</dt><dd>{% translate "2 or 3 sentences about you, in the third person." %}</dd></div>
+      <div><dt>{% translate "Your photo" %}</dt><dd>{% translate "Optional. We show it next to your talk if it is accepted." %}</dd></div>
       <div><dt>{% translate "Contact details" %}</dt><dd>{% translate "Your email, and a phone number or Telegram so we can reach you quickly." %}</dd></div>
       <div><dt>{% translate "Outline" %}</dt><dd>{% translate "Optional, for reviewers only: the main parts with rough minutes." %}</dd></div>
     </dl>
@@ -59,9 +60,9 @@
   <section class="block">
     <h2 id="how-we-choose">{% translate "How we choose" %}</h2>
     <ol class="steps">
-      <li><strong>{% translate "Proposals close" %} {{ event.cfp_deadline_dt|date:"j F Y" }}.</strong> {% translate "You can send up to three proposals." %}</li>
+      <li><strong>{% translate "Proposals close" %} {{ event.cfp_deadline_dt|longdate }}.</strong> {% translate "You can send up to three proposals." %}</li>
       <li><strong>{% translate "The program committee reads every proposal." %}</strong> {% translate "We look at what attendees will take away, not at your job title or how famous you are." %}</li>
-      <li><strong>{% translate "We write to every speaker by" %} {{ event.cfp_decisions_dt|date:"j F Y" }},</strong> {% translate "whether the proposal is accepted or not." %}</li>
+      <li><strong>{% translate "We write to every speaker by" %} {{ event.cfp_decisions_dt|longdate }},</strong> {% translate "whether the proposal is accepted or not." %}</li>
       <li><strong>{% translate "Accepted speakers confirm within a week." %}</strong> {% translate "Then we publish the program." %}</li>
     </ol>
     <h3>{% translate "Good to know" %}</h3>
