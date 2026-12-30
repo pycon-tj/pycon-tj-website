@@ -1,5 +1,7 @@
 from django.contrib import admin
 
+from apps.pages.photos import PortraitForm
+
 from .models import Proposal, Room, Speaker, Talk
 
 
@@ -10,7 +12,8 @@ class RoomAdmin(admin.ModelAdmin):
 
 @admin.register(Speaker)
 class SpeakerAdmin(admin.ModelAdmin):
-    list_display = ["name", "pretalx_code"]
+    form = PortraitForm
+    list_display = ["name", "job", "pretalx_code"]
     search_fields = ["name"]
     prepopulated_fields = {"slug": ["name"]}
 

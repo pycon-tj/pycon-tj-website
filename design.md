@@ -1,4 +1,4 @@
-# PyCon Tajikistan 2026 — Design
+# PyCon Tajikistan 2027 — Design
 
 > **Current direction (November 2026): "Салом, ҷаҳон!"**, which replaces "The Ascent" below.
 > The first PyCon in Tajikistan is the country's "Hello, world". The hero types `print("Салом, ҷаҳон!")` and the answer becomes the headline while the logo's sun rises behind the mountains.

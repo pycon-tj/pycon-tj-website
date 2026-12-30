@@ -1,4 +1,4 @@
-/* PyCon Tajikistan 2026: "Салом, ҷаҳон!"
+/* PyCon Tajikistan 2027: "Салом, ҷаҳон!"
    The first PyCon in Tajikistan is the country's "Hello, world".
    World: real photographs of Tajikistan, atlas ikat as the one material, Python at the prompt. */
 
@@ -488,7 +488,7 @@ html { scrollbar-color: var(--ink-2) var(--snow); }
 .card-featured h3 { color: var(--saffron); }
 .card-featured p { color: var(--on-ink-soft); }
 .card-featured .card-price { color: var(--snow); }
-.cohost { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: .2rem 1.2rem; padding: 1.2rem 1.4rem; border-radius: 10px; background: var(--paper); border-left: 6px solid var(--emerald); }
+.cohost { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: .2rem 1.2rem; padding: 1.2rem 1.4rem; border-radius: 10px; background: var(--paper); border-left: 6px solid var(--emerald); }
 .cohost-label { margin: 0; color: var(--text-soft); font-weight: 600; grid-column: 1 / -1; }
 .cohost-name { font: 900 var(--step-3)/1 var(--font-display); color: var(--ink); text-decoration: none; letter-spacing: -0.03em; }
 .cohost p:last-child { margin: 0; }
@@ -570,7 +570,7 @@ html { scrollbar-color: var(--ink-2) var(--snow); }
 .trademark, .credits { grid-column: 1 / -1; color: var(--on-deep-faint); margin: 0; max-width: none; }
 
 /* The header must never clip. Tajik and Russian menu words are long and the header lines up
-   with the page content, so the logo mark stands alone (the hero says "PyCon Tajikistan 2026")
+   with the page content, so the logo mark stands alone (the hero says "PyCon Tajikistan 2027")
    and the menu moves into the ☰ button below 1280px. */
 .brand-word { display: none; }
 @media (max-width: 1279px) {
@@ -640,4 +640,72 @@ html { scrollbar-color: var(--ink-2) var(--snow); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0s !important; }
   html { scroll-behavior: auto; }
+}
+
+/* ── 2027 pages: talk cards, partner logos, travel, FAQ, organizers ── */
+.showcase, .info-partners { background: var(--snow); padding-block: clamp(4rem, 9vw, 7rem); }
+.showcase h2, .info-partners h2 { color: var(--ink); }
+.info-partners { background: var(--paper); }
+.face { display: block; flex: none; width: 128px; height: 128px; border-radius: 50%; overflow: hidden; background: var(--line); }
+.face img { width: 100%; height: 100%; object-fit: cover; }
+.talk-cards, .team, .logo-row { list-style: none; margin: 1.8rem 0; padding: 0; display: grid; gap: 1rem; }
+.talk-cards { grid-template-columns: repeat(auto-fill, minmax(min(100%, 235px), 1fr)); }
+.talk-cards > li { display: grid; }
+.talk-card { display: flex; flex-direction: column; gap: 1rem; padding: 1.5rem; border-radius: 10px; background: var(--paper); border: 2px solid var(--line); color: var(--text); text-decoration: none; }
+a.talk-card { transition: border-color .2s, transform .2s var(--ease-out); }
+a.talk-card:hover { border-color: var(--ink); transform: translateY(-3px); }
+.talk-cards > .talk-card-empty { display: flex; border-style: dashed; border-color: #B4BEDB; }
+.talk-card-empty .face { background: var(--snow); border: 2px dashed #B4BEDB; }
+.talk-card p { margin: 0; }
+.talk-card h3 { color: var(--ink); margin: 0; overflow-wrap: anywhere; }
+.talk-who { display: grid; }
+.talk-who strong { color: var(--ink); }
+.talk-who span { color: var(--text-soft); font-size: var(--step--1); }
+.talk-tags, .btn-card { margin-top: auto; }
+.btn-card { min-height: 44px; padding: .6em 1em; font-size: var(--step--1); line-height: 1.2; text-align: center; }
+.day-title { margin-top: 2rem; color: var(--ink); }
+.speaker { display: flex; gap: clamp(1.2rem, 4vw, 2.5rem); align-items: flex-start; margin-top: 2.5rem; padding-top: 2rem; border-top: 2px solid var(--ink); }
+.speaker .face { width: clamp(96px, 18vw, 180px); height: clamp(96px, 18vw, 180px); }
+.speaker-job { font-weight: 700; }
+.logo-row { grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); max-width: 1000px; }
+.logo-tile { display: grid; place-items: center; height: 128px; padding: 1.2rem; border-radius: 10px; background: var(--paper); border: 2px solid var(--line); text-decoration: none; }
+a.logo-tile { transition: border-color .2s; }
+a.logo-tile:hover { border-color: var(--ink); }
+.logo-tile img { height: 56px; width: auto; max-width: 100%; object-fit: contain; }
+.logo-name { font: 800 var(--step-1)/1.2 var(--font-display); color: var(--ink); text-align: center; }
+.cohost-name img { height: 56px; width: auto; }
+.team { grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr)); gap: 2rem 1rem; }
+.team h3 { margin: 1rem 0 .2rem; color: var(--ink); }
+.team p { margin: 0; color: var(--text-soft); }
+.venue { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(1.5rem, 4vw, 3rem); }
+.venue address { font: 700 var(--step-1)/1.4 var(--font-body); color: var(--ink); margin-bottom: .8rem; }
+.venue-links { display: flex; flex-wrap: wrap; gap: .7rem; }
+.btn-outline { border-color: var(--ink); color: var(--ink); }
+.map { width: 100%; height: 100%; min-height: 360px; border: 2px solid var(--line); border-radius: 10px; }
+.page h2[id] { scroll-margin-top: 6rem; }
+.callout h3 { color: var(--saffron); }
+.callout a { color: var(--saffron); font-weight: 700; }
+.price { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem 2rem; margin: 1rem 0 1.8rem; padding-block: 1.2rem; border-block: 2px solid var(--ink); }
+.price p { margin: 0; font-weight: 600; }
+.price .price-sum { font: 900 var(--step-3)/1.05 var(--font-display); color: var(--ink); letter-spacing: -.03em; }
+.faq { border-top: 2px solid var(--ink); }
+.faq details { border-bottom: 1px solid var(--line); }
+.faq summary { padding: 1.1rem 0; cursor: pointer; font: 700 var(--step-1)/1.3 var(--font-display); color: var(--ink); }
+.faq summary::marker { color: var(--fuchsia); }
+.privacy h2 { margin-top: 1.6em; }
+.footer-contact { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-weight: 700; }
+.site-footer nav { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 1.5rem; }
+@media (max-width: 899px) { .venue { grid-template-columns: 1fr; } }
+@media (max-width: 560px) {
+  .talk-card { display: grid; grid-template-columns: 76px 1fr; column-gap: 1rem; }
+  .talk-cards > .talk-card-empty { display: grid; }
+  .talk-card .face { width: 76px; height: 76px; }
+  .talk-card h3, .talk-tags, .btn-card { grid-column: 1 / -1; }
+  .talk-card-empty:nth-child(n+4) { display: none !important; }
+}
+/* Long Russian and Tajik words in page titles must fit a phone. */
+@media (max-width: 600px) {
+  .page h1 { font-size: clamp(1.55rem, 7.6vw, 2.1rem); overflow-wrap: break-word; }
+  .page-head { grid-template-columns: minmax(0, 1fr); gap: 1.2rem; }
+  .page-head .medallion { width: 96px; justify-self: start; order: -1; }
 }

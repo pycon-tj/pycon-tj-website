@@ -154,31 +154,45 @@ STORAGES = {
 }
 
 # --- Wagtail -----------------------------------------------------------------
-WAGTAIL_SITE_NAME = "PyCon Tajikistan 2026"
+WAGTAIL_SITE_NAME = "PyCon Tajikistan 2027"
 WAGTAILADMIN_BASE_URL = os.environ.get("WAGTAILADMIN_BASE_URL", "http://localhost:8000")
 WAGTAILSEARCH_BACKENDS = {"default": {"BACKEND": "wagtail.search.backends.database"}}
 
 # --- Event facts (single source of truth, see tezis.md) -----------------------
 EVENT = {
-    "name": "PyCon Tajikistan 2026",
-    # Moved to May 2027; the day is not fixed yet. Set an ISO datetime here
-    # (e.g. "2027-05-15T09:00:00+05:00") to bring back the date and countdown.
-    "start": None,
+    "name": "PyCon Tajikistan 2027",
+    # Friday and Saturday. If these change, also change the written-out dates
+    # in apps/pages/context_processors.py (a test compares them).
+    "start": "2027-05-07T09:00:00+05:00",
+    "end": "2027-05-08T18:00:00+05:00",
     "city": "Dushanbe",
     "venue": "Dushanbe Innovation Institute",
-    "capacity": 100,
-    "summit_altitude_m": 2026,
-    "base_altitude_m": 800,
+    "venue_url": "https://dii.tj",
+    # The campus pin on Google Maps. Strings, so no language turns the dot into a comma.
+    "venue_lat": "38.57679",
+    "venue_lon": "68.73425",
+    "capacity": 150,
+    "ticket_price": 499,  # somoni, for both days
     # Proposed dates for a May 2027 conference: confirm with the program committee.
     "cfp_deadline": "2027-02-01",
     "cfp_decisions": "2027-03-01",
     "cohost": {"name": "Alif", "url": "https://alif.tj"},
+    # A partner without a logo file is shown by name.
+    "partners": [
+        {"name": "Alif", "url": "https://alif.tj", "logo": "img/partners/alif.svg"},
+        {"name": "SoftClub", "url": "https://softclub.tj", "logo": "img/partners/softclub.svg"},
+        {"name": "American Space", "url": "", "logo": ""},
+    ],
+    # Official accounts, shown in the footer once filled in:
+    # {"name": "Telegram", "url": "https://t.me/..."},
+    "social": [],
+    "code_url": "https://github.com/pycon-tj/pycon-tj-website",
 }
 PRETALX_EVENT_URL = os.environ.get(
     "PRETALX_EVENT_URL", ""
-)  # e.g. https://pretalx.com/pycon-tj-2026
+)  # e.g. https://pretalx.com/pycon-tj-2027
 PRETALX_API_TOKEN = os.environ.get("PRETALX_API_TOKEN", "")
-PRETIX_SHOP_URL = os.environ.get("PRETIX_SHOP_URL", "")  # e.g. https://pretix.eu/pycontj/2026/
+PRETIX_SHOP_URL = os.environ.get("PRETIX_SHOP_URL", "")  # e.g. https://pretix.eu/pycontj/2027/
 
 # --- Security (production) ---------------------------------------------------
 if not DEBUG:

@@ -1,5 +1,5 @@
 {% load i18n %}
-<form class="form" method="post" hx-post="{{ request.path }}" hx-target="#form-wrap" hx-swap="innerHTML" novalidate>
+<form class="form" method="post" hx-post="{{ request.path }}" hx-target="#form-wrap" hx-swap="innerHTML"{% if form.is_multipart %} enctype="multipart/form-data" hx-encoding="multipart/form-data"{% endif %} novalidate>
   {% csrf_token %}
   {{ form.non_field_errors }}
   {% for field in form %}
@@ -20,5 +20,6 @@
       </div>
     {% endif %}
   {% endfor %}
+  <p class="help">{% translate "How we use your data:" %} <a href="{% url 'privacy' %}">{% translate "Privacy policy" %}</a></p>
   <div><button class="btn btn-sun" type="submit">{{ submit }}</button></div>
 </form>

@@ -1,17 +1,17 @@
 {% extends "base.html" %}
-{% load i18n suzani_tags %}
-{% block title %}{{ talk.title }} | PyCon Tajikistan 2026{% endblock %}
+{% load i18n %}
+{% block title %}{{ talk.title }} | PyCon Tajikistan 2027{% endblock %}
 {% block content %}
 <article class="page">
   <p><a class="link" href="{% url 'schedule' %}">{% translate "Back to the program" %}</a></p>
-  <h1>{{ talk.title }}</h1>
+  <h1 lang="{{ talk.language }}">{{ talk.title }}</h1>
   <p><span class="tag">{{ talk.get_kind_display }}</span> <span class="tag" lang="{{ talk.language }}">{{ talk.get_language_display }}</span> <span class="tag">{{ talk.get_level_display }}</span></p>
-  {% if talk.start %}<p><strong>{{ talk.start|date:"j F, H:i" }}</strong> {{ talk.room|default:"" }}</p>{% endif %}
-  <div class="lead">{{ talk.abstract|linebreaks }}</div>
-  {% for s in talk.speakers.all %}
-    <section class="split">
-      <div><h2>{{ s.name }}</h2>{{ s.bio|linebreaks }}</div>
-      <div class="medallion" aria-hidden="true">{% rosette s.name 220 %}</div>
+  {% if talk.start %}<p><strong>{{ talk.start|date:"d.m.Y, H:i" }}</strong> {{ talk.room|default:"" }}</p>{% endif %}
+  <div class="talk-abstract" lang="{{ talk.language }}">{{ talk.abstract|linebreaks }}</div>
+  {% for person in talk.speakers.all %}
+    <section class="speaker">
+      <span class="face">{% if person.picture %}<img src="{{ person.picture }}" alt="{{ person.name }}" width="180" height="180">{% endif %}</span>
+      <div><h2>{{ person.name }}</h2>{% if person.job %}<p class="speaker-job">{{ person.job }}</p>{% endif %}{{ person.bio|linebreaks }}</div>
     </section>
   {% endfor %}
 </article>

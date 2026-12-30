@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% get_current_language as LANG %}
+{% block title %}{% translate "Privacy policy" %} | PyCon Tajikistan 2027{% endblock %}
+{% block description %}{% translate "What personal data this site collects, why, and how to have it deleted." %}{% endblock %}
+{% block content %}
+{# One full text per language in templates/pages/privacy/. Keep the three in step. #}
+<article class="page privacy">
+  {% with "pages/privacy/"|add:LANG|add:".html" as text %}{% include text %}{% endwith %}
+</article>
+{% endblock %}

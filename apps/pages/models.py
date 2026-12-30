@@ -1,4 +1,5 @@
 from django.db import models
+from django.utils.translation import get_language
 from django.utils.translation import gettext_lazy as _
 from wagtail import blocks
 from wagtail.admin.panels import FieldPanel
@@ -25,14 +26,39 @@ class HomePage(Page):
         from django.conf import settings
         from django.utils import timezone
 
-        from apps.sponsors.models import Tier
+        from apps.program.models import Talk
+        from apps.sponsors.models import InfoPartner, Tier
 
         context = super().get_context(request, *args, **kwargs)
-        context["tiers"] = Tier.objects.prefetch_related("sponsors").all()
-        if settings.EVENT["start"]:
-            start = datetime.fromisoformat(settings.EVENT["start"])
-            context["days_left"] = max((start - timezone.now()).days + 1, 0)
+        context |= Talk.objects.showcase(limit=8)
+        context["tiers"] = Tier.with_sponsors()
+        context["info_partners"] = InfoPartner.objects.filter(is_active=True)
+        start = datetime.fromisoformat(settings.EVENT["start"])
+        context["days_left"] = max((start - timezone.now()).days + 1, 0)
         return context
+
+
+class Organizer(models.Model):
+    """A member of the organizing team, shown on /organizers/."""
+
+    name = models.CharField(max_length=200)
+    role = models.CharField(max_length=200, blank=True, help_text="In English.")
+    role_ru = models.CharField("role in Russian", max_length=200, blank=True)
+    role_tg = models.CharField("role in Tajik", max_length=200, blank=True)
+    photo = models.ImageField(upload_to="organizers/", blank=True)
+    url = models.URLField(blank=True, help_text="Personal page, LinkedIn or Telegram.")
+    order = models.PositiveSmallIntegerField(default=0)
+    is_active = models.BooleanField(default=True)
+
+    class Meta:
+        ordering = ["order", "name"]
+
+    def __str__(self) -> str:
+        return self.name
+
+    @property
+    def local_role(self) -> str:
+        return getattr(self, f"role_{get_language()}", "") or self.role
 
 
 class StandardPage(Page):

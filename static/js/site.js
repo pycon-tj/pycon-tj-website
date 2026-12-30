@@ -1,4 +1,4 @@
-// PyCon Tajikistan 2026: site motion.
+// PyCon Tajikistan 2027: site motion.
 // One material carries the page: atlas (adras) ikat, the silk whose dyed threads never quite line up.
 // Content is visible without this script; it only plays sequences on top.
 (() => {

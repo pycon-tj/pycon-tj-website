@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% load i18n %}
+{% load i18n static %}
 {% block title %}{% translate "Sponsors and exhibitors" %} | PyCon Tajikistan{% endblock %}
 {% block description %}{% translate "Sponsor or exhibit at the first PyCon in Tajikistan: packages, benefits, booth options and an organizer contact." %}{% endblock %}
 {% block content %}
@@ -13,9 +13,14 @@
 
   <aside class="cohost">
     <p class="cohost-label">{% translate "Co-hosted with" %}</p>
-    <a class="cohost-name" href="{{ event.cohost.url }}" rel="noopener">{{ event.cohost.name }}</a>
+    <a class="cohost-name" href="{{ event.cohost.url }}" rel="noopener"><img src="{% static 'img/partners/alif.svg' %}" alt="{{ event.cohost.name }}" height="56"></a>
     <p>{% translate "Alif is co-hosting the first PyCon in Tajikistan together with the local Python community." %}</p>
   </aside>
+
+  <section class="block">
+    <h2>{% translate "Our partners" %}</h2>
+    {% include "sponsors/_partners.html" %}
+  </section>
 
   <nav class="toc" aria-label="{% translate "On this page" %}">
     <a href="#why">{% translate "Why sponsor" %}</a>
@@ -49,7 +54,7 @@
 
   <section class="block">
     <h2 id="booths">{% translate "Booths" %}</h2>
-    <p>{% translate "Booths stand in the hall where attendees have tea and lunch, so people stop by all day. Book a booth on its own or add one to any package." %}</p>
+    <p>{% translate "Booths stand in the hall where attendees have tea and lunch, so people stop by on both days. Book a booth on its own or add one to any package." %}</p>
     <div class="cards">
       <article class="card"><h3>{% translate "Booth" %}</h3><p>{% translate "A table, chairs, power and space for your banner. For companies that want to meet attendees and hire." %}</p></article>
       <article class="card"><h3>{% translate "Startup table" %}</h3><p>{% translate "A smaller table at a lower price, for young companies from Tajikistan." %}</p></article>

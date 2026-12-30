@@ -7,7 +7,14 @@ from django.views.decorators.cache import cache_control
 
 import suzani
 
+from .models import Organizer
+
 SUZANI_SOURCE = Path(suzani.__file__)
+
+
+def organizers(request: HttpRequest) -> HttpResponse:
+    team = Organizer.objects.filter(is_active=True)
+    return render(request, "pages/organizers.html", {"team": team})
 
 
 def suzani_maker(request: HttpRequest) -> HttpResponse:

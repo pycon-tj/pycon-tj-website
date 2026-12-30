@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% load i18n %}
+{% block title %}{% translate "Venue and travel" %} | PyCon Tajikistan 2027{% endblock %}
+{% block description %}{% translate "The conference address in Dushanbe, a map, the airport, hotels and visa invitation letters." %}{% endblock %}
+{% block content %}
+<article class="page">
+  <header class="page-head page-head-wide">
+    <div>
+      <h1>{% translate "Venue and travel" %}</h1>
+      <p class="lead">{% translate "How to find us in Dushanbe, and what to arrange if you come from abroad." %}</p>
+    </div>
+  </header>
+
+  <nav class="toc" aria-label="{% translate "On this page" %}">
+    <a href="#venue">{% translate "Venue" %}</a>
+    <a href="#airport">{% translate "Airport" %}</a>
+    <a href="#hotels">{% translate "Hotels" %}</a>
+    <a href="#visa">{% translate "Visa and invitation letters" %}</a>
+  </nav>
+
+  <section class="block venue">
+    <div>
+      <h2 id="venue">{% translate "Dushanbe Innovation Institute" %}</h2>
+      <address>{% translate "32B Bahouddinov Street, Dushanbe, Tajikistan" %}</address>
+      <p>{{ event.dates_long }}</p>
+      <h3>{% translate "Directions" %}</h3>
+      <p>{% translate "The institute is in the west of the city. The easiest way is a taxi: show the driver the address above, or open the map in your ride app." %}</p>
+      <p class="venue-links">
+        <a class="btn btn-ink" href="https://www.google.com/maps/search/?api=1&amp;query=Dushanbe+Innovation+Institute+32B+Bahouddinov+Street" rel="noopener">Google Maps</a>
+        <a class="btn btn-outline" href="https://yandex.com/maps/?pt={{ event.venue_lon }},{{ event.venue_lat }}&amp;z=16" rel="noopener">Yandex Maps</a>
+      </p>
+    </div>
+    <iframe class="map" title="{% translate "Map: Dushanbe Innovation Institute" %}" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=68.7222%2C38.5688%2C68.7462%2C38.5848&amp;layer=mapnik&amp;marker={{ event.venue_lat }}%2C{{ event.venue_lon }}"></iframe>
+  </section>
+
+  <section class="block">
+    <h2 id="airport">{% translate "Airport" %}</h2>
+    <p>{% translate "Dushanbe International Airport (DYU) is inside the city, about 9 km from the venue in a straight line. Take a taxi from the terminal: order in a ride app, or agree the price before you get in." %} <a class="link" href="https://airport.tj" rel="noopener">airport.tj</a></p>
+  </section>
+
+  <section class="block">
+    <h2 id="hotels">{% translate "Hotels" %}</h2>
+    <p>{% translate "Two large hotels in the centre. We have no booking deal with them, so compare prices. Smaller hotels and hostels are on the usual booking sites." %}</p>
+    <dl class="formats">
+      <div><dt><a class="link" href="https://www.serenahotels.com/dushanbe" rel="noopener">Dushanbe Serena Hotel</a></dt><dd>{% translate "14 Rudaki Avenue" %}</dd></div>
+      <div><dt><a class="link" href="https://www.hyatt.com/hyatt-regency/en-US/dushr-hyatt-regency-dushanbe" rel="noopener">Hyatt Regency Dushanbe</a></dt><dd>{% translate "26/1 Ismoili Somoni Avenue" %}</dd></div>
+    </dl>
+  </section>
+
+  <section class="block">
+    <h2 id="visa">{% translate "Visa and invitation letters" %}</h2>
+    <ul class="ticks">
+      <li>{% translate "Citizens of many countries can stay for up to 30 days without a visa." %} <a class="link" href="https://consular.tj/en/pages/need-visa/" rel="noopener">{% translate "Check whether you need one" %}</a></li>
+      <li>{% translate "If you need a visa, many nationalities can apply online at" %} <a class="link" href="https://www.evisa.tj" rel="noopener">evisa.tj</a>.</li>
+      <li>{% translate "If you stay longer than 10 working days, you must register with the authorities." %} <a class="link" href="https://consular.tj/en/pages/registration-procedure/" rel="noopener">{% translate "Registration rules" %}</a></li>
+    </ul>
+    <aside class="callout">
+      <h3>{% translate "Need an invitation letter?" %}</h3>
+      <p>{% translate "Write to" %} <a href="mailto:hello@pycon.tj?subject=Invitation%20letter">hello@pycon.tj</a>. {% translate "Tell us your full name, your citizenship and your travel dates. Please do not send a passport scan: we will tell you what else is needed. Write early, because visas take time." %}</p>
+    </aside>
+  </section>
+
+  <p class="block"><a class="link" href="{% url 'explore' %}">{% translate "Explore Tajikistan" %}</a></p>
+</article>
+{% endblock %}

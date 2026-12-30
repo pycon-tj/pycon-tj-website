@@ -19,8 +19,8 @@
       <article class="card"><h3>{% translate "Room support" %}</h3><p>{% translate "Keep a room running: start sessions on time, pass the microphone for questions and help people find seats." %}</p></article>
       <article class="card"><h3>{% translate "Speaker assistance" %}</h3><p>{% translate "Meet speakers, take them to their room and check their slides and timing before they go on stage." %}</p></article>
       <article class="card"><h3>{% translate "Photography" %}</h3><p>{% translate "Capture talks, hallway moments and the crowd. Bring your own camera or a good phone." %}</p></article>
-      <article class="card"><h3>{% translate "Social media" %}</h3><p>{% translate "Share the day as it happens, in Tajik, Russian or English." %}</p></article>
-      <article class="card"><h3>{% translate "Setup and teardown" %}</h3><p>{% translate "Help set up the hall the day before and pack everything up at the end." %}</p></article>
+      <article class="card"><h3>{% translate "Social media" %}</h3><p>{% translate "Share the conference as it happens, in Tajik, Russian or English." %}</p></article>
+      <article class="card"><h3>{% translate "Setup and teardown" %}</h3><p>{% translate "Help set up the hall on Thursday, May 6, and pack everything up at the end." %}</p></article>
     </div>
   </section>
 
@@ -35,7 +35,7 @@
 
   <section class="block form-block">
     <h2 id="apply">{% translate "Join the crew" %}</h2>
-    <p>{% translate "Choose the role you would like most and tell us when you can help." %}</p>
+    <p><strong>{{ event.dates_long }}.</strong> {% translate "Choose the role you would like most and tell us when you can help." %}</p>
     <div id="form-wrap">{% include "partials/form.html" %}</div>
   </section>
 </article>

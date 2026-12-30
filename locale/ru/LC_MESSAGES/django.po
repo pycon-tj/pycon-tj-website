@@ -5,6 +5,9 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
+msgid "14 Rudaki Avenue"
+msgstr "проспект Рудаки, 14"
+
 msgid "2 or 3 sentences about you, in the third person."
 msgstr "2–3 предложения о вас, в третьем лице."
 
@@ -18,6 +21,9 @@ msgid ""
 "25 minutes, then 5 minutes for questions. Most of the program is talks."
 msgstr "25 минут и ещё 5 на вопросы. Большая часть программы — доклады."
 
+msgid "26/1 Ismoili Somoni Avenue"
+msgstr "проспект Исмоили Сомони, 26/1"
+
 msgid ""
 "30 to 60 minutes north by car. A cold mountain river, fresh air and "
 "teahouses where you eat on platforms over the water. Half a day is enough."
@@ -25,13 +31,14 @@ msgstr ""
 "30–60 минут на машине к северу. Холодная горная река, свежий воздух и "
 "чайханы, где едят на помостах над водой. Хватит полдня."
 
-msgid ""
-"5 minutes on anything. No proposal needed: sign up on the conference day."
-msgstr ""
-"5 минут на любую тему. Заявка не нужна: запишитесь в день конференции."
+msgid "32B Bahouddinov Street, Dushanbe, Tajikistan"
+msgstr "ул. Бахоуддинова 32Б, Душанбе, Таджикистан"
 
-msgid "5 minutes, sign up on the day"
-msgstr "5 минут, запись в день события"
+msgid "5 minutes on anything. No proposal needed: sign up at the conference."
+msgstr "5 минут на любую тему. Заявка не нужна: запишитесь на конференции."
+
+msgid "5 minutes, sign up at the conference"
+msgstr "5 минут, запись на конференции"
 
 msgid "90 minutes, hands-on"
 msgstr "90 минут практики"
@@ -107,6 +114,9 @@ msgstr ""
 msgid "Advanced"
 msgstr "Продвинутый"
 
+msgid "Airport"
+msgstr "Аэропорт"
+
 msgid ""
 "Alif is co-hosting the first PyCon in Tajikistan together with the local "
 "Python community."
@@ -151,6 +161,12 @@ msgstr "Заявка получена. Ответим по почте в теч�
 msgid "Apply for financial aid"
 msgstr "Подать заявку на помощь"
 
+msgid ""
+"Apply for financial aid. We give free tickets and help with travel costs."
+msgstr ""
+"Подайте заявку на финансовую помощь. Мы даём бесплатные билеты и помогаем с "
+"дорогой."
+
 msgid "Ask before you photograph people. Most will say yes."
 msgstr ""
 "Спрашивайте разрешения, прежде чем фотографировать людей. Почти все "
@@ -174,6 +190,9 @@ msgstr "Базовый лагерь"
 msgid "Become a sponsor"
 msgstr "Стать спонсором"
 
+msgid "Become an information partner"
+msgstr "Стать информационным партнёром"
+
 msgid "Beginner"
 msgstr "Начальный"
 
@@ -195,13 +214,16 @@ msgstr "Стенды"
 
 msgid ""
 "Booths stand in the hall where attendees have tea and lunch, so people stop "
-"by all day. Book a booth on its own or add one to any package."
+"by on both days. Book a booth on its own or add one to any package."
 msgstr ""
 "Стенды стоят в зале, где участники пьют чай и обедают, поэтому к ним "
-"подходят весь день. Стенд можно взять отдельно или добавить к любому пакету."
+"подходят оба дня. Стенд можно взять отдельно или добавить к любому пакету."
 
 msgid "Both"
 msgstr "И то, и другое"
+
+msgid "Both conference days"
+msgstr "Оба дня конференции"
 
 msgid "Bring Education Day to your school"
 msgstr "Пригласите День образования в вашу школу"
@@ -215,11 +237,17 @@ msgstr "Приходите с ноутбуком. Уходите с работа
 msgid "Buy a ticket"
 msgstr "Купить билет"
 
+msgid "Buying, paying and refunds"
+msgstr "Покупка, оплата и возврат"
+
 msgid "Call for speakers"
 msgstr "Приём заявок на доклады"
 
 msgid "Call for volunteers"
 msgstr "Набор волонтёров"
+
+msgid "Can I give a talk?"
+msgstr "Могу ли я выступить?"
 
 msgid "Cannot afford a ticket or travel?"
 msgstr "Не можете оплатить билет или дорогу?"
@@ -231,11 +259,14 @@ msgstr ""
 "Снимайте доклады, общение в коридорах и зал. Возьмите свою камеру или "
 "хороший телефон."
 
-msgid "Check the rules for your passport before you book."
-msgstr "Проверьте правила для вашего паспорта до покупки билетов."
+msgid "Check whether you need one"
+msgstr "Проверьте, нужна ли она вам"
 
 msgid "Choose the role you would like most and tell us when you can help."
 msgstr "Выберите роль, которая вам ближе, и укажите, когда сможете помочь."
+
+msgid "Citizens of many countries can stay for up to 30 days without a visa."
+msgstr "Граждане многих стран могут находиться в стране до 30 дней без визы."
 
 msgid "City you travel from"
 msgstr "Город, откуда вы едете"
@@ -245,9 +276,6 @@ msgstr "Соорганизатор:"
 
 msgid "Code of Conduct"
 msgstr "Кодекс поведения"
-
-msgid "Coming soon"
-msgstr "Скоро"
 
 msgid ""
 "Coming to Tajikistan for the first time? Here is a short guide to Dushanbe, "
@@ -264,12 +292,6 @@ msgstr "Партнёры из сообщества, университеты и 
 
 msgid "Community table"
 msgstr "Стол сообщества"
-
-msgid "Conference day, afternoon"
-msgstr "День конференции, после обеда"
-
-msgid "Conference day, morning"
-msgstr "День конференции, утро"
 
 msgid "Contact details"
 msgstr "Контакты"
@@ -289,6 +311,22 @@ msgstr "Поездки на день"
 msgid "Declined"
 msgstr "Отклонена"
 
+msgid "Directions"
+msgstr "Как добраться"
+
+msgid "Do I need a laptop?"
+msgstr "Нужен ли ноутбук?"
+
+msgid "Do I need a visa?"
+msgstr "Нужна ли мне виза?"
+
+msgid ""
+"Do you run a news site, a channel or a community? Tell your readers about "
+"PyCon Tajikistan and your logo will be here."
+msgstr ""
+"У вас СМИ, канал или сообщество? Расскажите о PyCon Tajikistan своей "
+"аудитории, и здесь появится ваш логотип."
+
 msgid "Download as a profile picture"
 msgstr "Скачать как аватар"
 
@@ -307,6 +345,15 @@ msgstr "Душанбе"
 
 msgid "Dushanbe Innovation Institute"
 msgstr "Душанбинский инновационный институт"
+
+msgid ""
+"Dushanbe International Airport (DYU) is inside the city, about 9 km from the"
+" venue in a straight line. Take a taxi from the terminal: order in a ride "
+"app, or agree the price before you get in."
+msgstr ""
+"Международный аэропорт Душанбе (DYU) находится в черте города, примерно в 9 "
+"км от института по прямой. От терминала возьмите такси: закажите в "
+"приложении или договоритесь о цене до посадки."
 
 msgid ""
 "Dushanbe is a green, walkable capital with wide avenues, plane trees and "
@@ -332,11 +379,11 @@ msgid "Every attendee agrees to follow our"
 msgstr "Каждый участник соглашается соблюдать наш"
 
 msgid ""
-"Every ticket includes all talks and workshops, lunch, tea all day, stickers "
-"and your personal suzani badge."
+"Every ticket includes all talks and workshops, lunch and tea on both days, "
+"stickers and your personal suzani badge."
 msgstr ""
-"В каждый билет входят все доклады и воркшопы, обед, чай весь день, стикеры и"
-" ваш личный бейдж с сюзане."
+"В каждый билет входят все доклады и воркшопы, обед и чай в оба дня, стикеры "
+"и ваш личный бейдж с сюзане."
 
 msgid ""
 "Everything a visitor needs: tickets, financial aid, the Code of Conduct and "
@@ -368,9 +415,10 @@ msgid "First-time speakers"
 msgstr "Новичкам"
 
 msgid ""
-"Five minutes, any topic, sign up on the day. Your first talk could be here."
+"Five minutes, any topic, sign up at the conference. Your first talk could be"
+" here."
 msgstr ""
-"Пять минут, любая тема, запись в день события. Ваш первый доклад может быть "
+"Пять минут, любая тема, запись на конференции. Ваш первый доклад может быть "
 "здесь."
 
 msgid "Food"
@@ -409,6 +457,18 @@ msgid ""
 "Free tickets and travel support for people who could not come otherwise."
 msgstr ""
 "Бесплатные билеты и помощь с дорогой для тех, кто иначе не смог бы приехать."
+
+msgid "Friday and Saturday, May 7–8, 2027"
+msgstr "Пятница и суббота, 7–8 мая 2027 года"
+
+msgid "Friday, May 7"
+msgstr "Пятница, 7 мая"
+
+msgid "Friday, May 7, afternoon"
+msgstr "Пятница, 7 мая, после обеда"
+
+msgid "Friday, May 7, morning"
+msgstr "Пятница, 7 мая, утро"
 
 msgid "Friends of the trail"
 msgstr "Друзья тропы"
@@ -452,8 +512,9 @@ msgstr ""
 msgid "Headline partner. Your name at the top of the mountain."
 msgstr "Генеральный партнёр. Ваше имя на вершине горы."
 
-msgid "Help set up the hall the day before and pack everything up at the end."
-msgstr "Помогите подготовить зал накануне и всё собрать в конце."
+msgid ""
+"Help set up the hall on Thursday, May 6, and pack everything up at the end."
+msgstr "Помогите подготовить зал в четверг, 6 мая, и всё собрать в конце."
 
 msgid "Help start something."
 msgstr "Помогите начать новое."
@@ -468,17 +529,44 @@ msgstr ""
 "История и искусство от древней Согдианы до наших дней в одном большом "
 "современном здании."
 
+msgid "Hotels"
+msgstr "Отели"
+
+msgid "How much is a ticket?"
+msgstr "Сколько стоит билет?"
+
+msgid ""
+"How to find us in Dushanbe, and what to arrange if you come from abroad."
+msgstr ""
+"Как найти нас в Душанбе и что подготовить, если вы едете из-за рубежа."
+
 msgid "How we choose"
 msgstr "Как мы выбираем"
 
 msgid "How we keep PyCon friendly and safe, and how to get help."
 msgstr "Как мы делаем PyCon дружелюбным и безопасным и где получить помощь."
 
+msgid "How we use your data:"
+msgstr "Как мы используем ваши данные:"
+
+msgid "I am new to Python. Is it for me?"
+msgstr "Я новичок в Python. Мне будет интересно?"
+
 msgid "I need a free ticket"
 msgstr "Мне нужен бесплатный билет"
 
 msgid "I'd like a mentor to help me prepare"
 msgstr "Хочу наставника для подготовки"
+
+msgid "If you need a visa, many nationalities can apply online at"
+msgstr "Если виза нужна, граждане многих стран могут оформить её онлайн на"
+
+msgid ""
+"If you stay longer than 10 working days, you must register with the "
+"authorities."
+msgstr ""
+"Если вы остаётесь дольше 10 рабочих дней, нужно зарегистрироваться в органах"
+" внутренних дел."
 
 msgid ""
 "In the Varzob valley, a path climbs a side gorge to the Gusgarf waterfall. "
@@ -491,6 +579,9 @@ msgstr ""
 "солнца и удобную обувь и идите с местным гидом или друзьями, которые знают "
 "дорогу. Спросите в нашем чате сообщества — наверняка кто-то составит "
 "компанию."
+
+msgid "Information partners"
+msgstr "Информационные партнёры"
 
 msgid "Intended audience"
 msgstr "Для кого доклад"
@@ -506,6 +597,16 @@ msgstr "Озеро Искандеркуль на фоне голых Фанск�
 
 msgid "Iskanderkul, a mountain lake in the Fann Mountains."
 msgstr "Искандеркуль — горное озеро в Фанских горах."
+
+msgid ""
+"It depends on your passport. The travel page explains how to check and how "
+"to ask for an invitation letter."
+msgstr ""
+"Зависит от вашего паспорта. На странице о поездке написано, как это "
+"проверить и как запросить приглашение."
+
+msgid "Job title and company"
+msgstr "Должность и компания"
 
 msgid "Join the crew"
 msgstr "Присоединиться к команде"
@@ -568,9 +669,6 @@ msgstr "Главное меню"
 msgid "Make your suzani"
 msgstr "Создать своё сюзане"
 
-msgid "Many nationalities can get an e-visa online at"
-msgstr "Гражданам многих стран можно оформить электронную визу на сайте"
-
 msgid ""
 "Many of the best talks come from people who have never spoken before. Tick "
 "the box in the form and we will pair you with an experienced speaker who "
@@ -580,6 +678,12 @@ msgstr ""
 "Многие лучшие доклады делают те, кто раньше не выступал. Отметьте галочку в "
 "форме, и мы найдём вам опытного спикера: он поможет с заявкой, слайдами и "
 "репетицией. Новички претендуют на те же слоты, что и все."
+
+msgid "Map: Dushanbe Innovation Institute"
+msgstr "Карта: Душанбинский инновационный институт"
+
+msgid "May 7–8, 2027"
+msgstr "7–8 мая 2027 года"
 
 msgid "Meet people you could hire."
 msgstr "Познакомьтесь с будущими сотрудниками."
@@ -614,11 +718,17 @@ msgstr ""
 "Деньги не должны вас останавливать. Мы даём бесплатные билеты и возмещаем "
 "дорогу по чекам после конференции. Помощь зависит от нужды, а не от резюме."
 
+msgid "My question is not here"
+msgstr "Моего вопроса здесь нет"
+
 msgid "National Museum of Tajikistan"
 msgstr "Национальный музей Таджикистана"
 
 msgid "Navruz Palace"
 msgstr "Дворец Навруз"
+
+msgid "Need an invitation letter?"
+msgstr "Нужно приглашение?"
 
 msgid "Need help with travel costs?"
 msgstr "Нужна помощь с дорогой?"
@@ -632,9 +742,8 @@ msgstr "Новости"
 msgid "No experience needed. We run a short training before the conference."
 msgstr "Опыт не нужен. Перед конференцией проведём короткое обучение."
 
-msgid "No news yet. Follow our Telegram channel to hear first."
-msgstr ""
-"Новостей пока нет. Подпишитесь на наш Telegram-канал, чтобы узнать первыми."
+msgid "No news yet. Come back soon."
+msgstr "Новостей пока нет. Загляните позже."
 
 msgid ""
 "No sales pitches: talk about what you built and learned, not about a "
@@ -642,6 +751,9 @@ msgid ""
 msgstr ""
 "Без рекламы: рассказывайте о том, что вы сделали и чему научились, а не о "
 "продукте."
+
+msgid "No talks match this filter yet."
+msgstr "Пока нет докладов для этого фильтра."
 
 msgid "Non"
 msgstr "Нон"
@@ -658,29 +770,36 @@ msgstr "Сейчас на сцене"
 msgid "On this page"
 msgstr "На этой странице"
 
-msgid "One day of Python, in three languages"
-msgstr "Один день Python на трёх языках"
+msgid "One ticket covers both days, with lunch and tea."
+msgstr "Один билет на оба дня, с обедом и чаем."
+
+msgid "One ticket covers both days."
+msgstr "Один билет на оба дня."
 
 msgid ""
-"One day of talks, workshops and green tea in Dushanbe. Here is everything "
-"you need as a visitor."
+"One ticket, two days, 150 participants. Student tickets are paid for by our "
+"sponsors."
 msgstr ""
-"Один день докладов, воркшопов и зелёного чая в Душанбе. Здесь всё, что нужно"
-" посетителю."
+"Один билет, два дня, 150 участников. Студенческие билеты оплачивают наши "
+"спонсоры."
 
-msgid ""
-"One ticket, one day, a hundred new friends. Student tickets are paid for by "
-"our sponsors."
-msgstr ""
-"Один билет, один день, сто новых друзей. Студенческие билеты оплачивают наши"
-" спонсоры."
+msgid "Only for workshops."
+msgstr "Только для воркшопов."
 
 msgid "Optional, for reviewers only: the main parts with rough minutes."
 msgstr ""
 "Необязательно, только для рецензентов: основные части с примерным временем."
 
+msgid ""
+"Optional. JPG, PNG or WebP, up to 5 MB. We show it if your talk is accepted."
+msgstr ""
+"Необязательно. JPG, PNG или WebP, до 5 МБ. Покажем, если доклад примут."
+
 msgid "Optional. Not sure yet? Leave it empty."
 msgstr "Необязательно. Ещё не решили? Оставьте пустым."
+
+msgid "Optional. We show it next to your talk if it is accepted."
+msgstr "Необязательно. Покажем рядом с докладом, если его примут."
 
 msgid ""
 "Optional: the main parts with rough minutes. Only the committee sees it."
@@ -690,8 +809,14 @@ msgstr ""
 msgid "Organization"
 msgstr "Организация"
 
+msgid "Organizers"
+msgstr "Организаторы"
+
 msgid "Oshi palav"
 msgstr "Оши палав"
+
+msgid "Our partners"
+msgstr "Наши партнёры"
 
 msgid "Outline"
 msgstr "План"
@@ -717,6 +842,9 @@ msgstr "Пакеты, стенды и как связаться с органи�
 
 msgid "Page not found"
 msgstr "Страница не найдена"
+
+msgid "Participants"
+msgstr "Участников"
 
 msgid "Pastries filled with meat and onion, baked on the wall of a clay oven."
 msgstr "Пирожки с мясом и луком, испечённые на стенке глиняной печи."
@@ -775,6 +903,9 @@ msgstr "Желаемая роль"
 msgid "Price on request"
 msgstr "Цена по запросу"
 
+msgid "Privacy policy"
+msgstr "Политика конфиденциальности"
+
 msgid "Program"
 msgstr "Программа"
 
@@ -797,6 +928,13 @@ msgstr ""
 "PyCon Tajikistan — мероприятие без притеснений для всех. Прочитайте кодекс "
 "поведения и узнайте, как сообщить о нарушении."
 
+msgid ""
+"PyCon Tajikistan is organized by a team at the Dushanbe Innovation "
+"Institute, together with Alif and the local Python community."
+msgstr ""
+"PyCon Tajikistan организует команда Душанбинского инновационного института "
+"вместе с Alif и местным Python-сообществом."
+
 msgid "PyCon is a trademark of the Python Software Foundation."
 msgstr "PyCon является товарным знаком Python Software Foundation."
 
@@ -816,6 +954,9 @@ msgstr ""
 
 msgid "Questions"
 msgstr "Вопросы"
+
+msgid "Questions and answers"
+msgstr "Вопросы и ответы"
 
 msgid "Questions before you send? Write to"
 msgstr "Есть вопросы? Пишите на"
@@ -837,6 +978,9 @@ msgstr "Посмотреть код"
 
 msgid "Registration desk"
 msgstr "Стойка регистрации"
+
+msgid "Registration rules"
+msgstr "Правила регистрации"
 
 msgid "Ridge"
 msgstr "Хребет"
@@ -870,11 +1014,20 @@ msgstr "Проспект и парк Рудаки"
 msgid "Sambusa"
 msgstr "Самбуса"
 
+msgid "Saturday, May 8"
+msgstr "Суббота, 8 мая"
+
+msgid "Saturday, May 8, afternoon"
+msgstr "Суббота, 8 мая, после обеда"
+
+msgid "Saturday, May 8, morning"
+msgstr "Суббота, 8 мая, утро"
+
 msgid "Say hello in Python"
 msgstr "Скажите привет на Python"
 
-msgid "Seats"
-msgstr "Мест"
+msgid "Schedule"
+msgstr "Расписание"
 
 msgid "See the program"
 msgstr "Смотреть программу"
@@ -901,9 +1054,9 @@ msgstr ""
 msgid "Setup and teardown"
 msgstr "Подготовка и сборы"
 
-msgid "Share the day as it happens, in Tajik, Russian or English."
+msgid "Share the conference as it happens, in Tajik, Russian or English."
 msgstr ""
-"Рассказывайте о дне в реальном времени — на таджикском, русском или "
+"Рассказывайте о конференции в реальном времени — на таджикском, русском или "
 "английском."
 
 msgid "Share what you know"
@@ -916,11 +1069,25 @@ msgid ""
 "Short and clear. Say what the talk is about, not just something clever."
 msgstr "Коротко и ясно. Скажите, о чём доклад, а не просто что-то остроумное."
 
+msgid ""
+"Short answers about tickets, languages, food, visas and talks at PyCon "
+"Tajikistan."
+msgstr ""
+"Короткие ответы о билетах, языках, еде, визах и докладах PyCon Tajikistan."
+
+msgid "Short answers to what people ask most."
+msgstr "Короткие ответы на частые вопросы."
+
 msgid "Short bio"
 msgstr "Краткая биография"
 
 msgid "Show your engineering."
 msgstr "Покажите свою инженерию."
+
+msgid ""
+"Shown under your name in the program. Students can write their university."
+msgstr ""
+"Показываем под вашим именем в программе. Студенты могут указать университет."
 
 msgid "Skip to content"
 msgstr "Перейти к содержанию"
@@ -944,6 +1111,9 @@ msgstr "Помощь спикерам"
 msgid "Speakers"
 msgstr "Спикерам"
 
+msgid "Speakers and talks"
+msgstr "Спикеры и доклады"
+
 msgid "Sponsor"
 msgstr "Спонсорам"
 
@@ -963,12 +1133,8 @@ msgstr "Спонсоры и экспоненты"
 msgid "Sponsors keep it open to everyone"
 msgstr "Спонсоры делают PyCon доступным для всех"
 
-msgid ""
-"Sponsors keep tickets affordable and help students attend. Higher support, "
-"higher ledge."
-msgstr ""
-"Спонсоры делают билеты доступными и помогают студентам прийти. Больше "
-"поддержка, выше уступ."
+msgid "Sponsors keep tickets affordable and help students attend."
+msgstr "Спонсоры делают билеты доступными и помогают студентам прийти."
 
 msgid "Sponsorship"
 msgstr "Спонсорство"
@@ -987,13 +1153,6 @@ msgstr "Студенческий"
 
 msgid "Student exhibition"
 msgstr "Студенческая выставка"
-
-msgid ""
-"Student, personal and supporter tickets. Every ticket includes lunch and tea"
-" all day."
-msgstr ""
-"Студенческие, личные и билеты поддержки. В каждый билет входят обед и чай "
-"весь день."
 
 msgid "Submit a talk"
 msgstr "Подать доклад"
@@ -1034,6 +1193,12 @@ msgstr ""
 msgid "Tajik, Russian and English"
 msgstr "Таджикский, русский и английский"
 
+msgid ""
+"Tajik, Russian and English. The program shows the language of each talk."
+msgstr ""
+"На таджикском, русском и английском. Язык каждого доклада указан в "
+"программе."
+
 msgid "Tajik, Russian or English"
 msgstr "Таджикский, русский или английский"
 
@@ -1062,12 +1227,6 @@ msgstr "Доклады"
 
 msgid "Talks and workshops, filtered by language and level."
 msgstr "Доклады и воркшопы с фильтром по языку и уровню."
-
-msgid ""
-"Talks appear here after the call for talks closes. Want to be on this list?"
-msgstr ""
-"Доклады появятся здесь после окончания приёма заявок. Хотите оказаться в "
-"списке?"
 
 msgid "Talks in Tajik, Russian and English"
 msgstr "Доклады на таджикском, русском и английском"
@@ -1115,6 +1274,15 @@ msgstr ""
 "на"
 
 msgid ""
+"Tell us your full name, your citizenship and your travel dates. Please do "
+"not send a passport scan: we will tell you what else is needed. Write early,"
+" because visas take time."
+msgstr ""
+"Укажите имя и фамилию, гражданство и даты поездки. Скан паспорта присылать "
+"не нужно: мы сообщим, что ещё потребуется. Пишите заранее, оформление визы "
+"занимает время."
+
+msgid ""
 "Thank you! We'll send the prospectus and reply within three working days."
 msgstr "Спасибо! Мы пришлём проспект и ответим в течение трёх рабочих дней."
 
@@ -1129,6 +1297,12 @@ msgstr ""
 "этой странице."
 
 msgid ""
+"The Dushanbe Innovation Institute team behind the first PyCon in Tajikistan."
+msgstr ""
+"Команда Душанбинского инновационного института, которая проводит первый "
+"PyCon в Таджикистане."
+
+msgid ""
 "The Rohat teahouse on Rudaki Avenue, with tall columns and a tiled panel on "
 "its wall"
 msgstr ""
@@ -1138,14 +1312,23 @@ msgstr ""
 msgid "The Varzob gorge, less than an hour north of the city."
 msgstr "Варзобское ущелье — меньше часа к северу от города."
 
+msgid "The address, a map, the airport, hotels and visa invitation letters."
+msgstr "Адрес, карта, аэропорт, отели и приглашения для визы."
+
 msgid "The arched facade of Mehrgon market in Dushanbe"
 msgstr "Арочный фасад рынка Мехргон в Душанбе"
 
 msgid "The best talks happen between talks, over a cup of green tea."
 msgstr "Лучшие разговоры случаются между докладами, за чашкой зелёного чая."
 
-msgid "The capital. The first PyCon in Tajikistan opens here soon."
-msgstr "Столица. Скоро здесь откроется первый PyCon в Таджикистане."
+msgid "The capital. The first PyCon in Tajikistan opens here in May 2027."
+msgstr "Столица. В мае 2027 года здесь откроется первый PyCon в Таджикистане."
+
+msgid ""
+"The conference address in Dushanbe, a map, the airport, hotels and visa "
+"invitation letters."
+msgstr ""
+"Адрес конференции в Душанбе, карта, аэропорт, отели и приглашения для визы."
 
 msgid ""
 "The currency is the Tajik somoni (TJS). Carry cash: cards work in hotels and"
@@ -1153,9 +1336,6 @@ msgid ""
 msgstr ""
 "Валюта — таджикский сомони (TJS). Носите наличные: карты принимают в отелях "
 "и крупных магазинах, банкоматы есть в центре."
-
-msgid "The day before, for setup"
-msgstr "Накануне, для подготовки"
 
 msgid ""
 "The first PyCon in Tajikistan is run by volunteers. Give a few hours and get"
@@ -1166,11 +1346,24 @@ msgstr ""
 "начиналось."
 
 msgid ""
-"The first PyCon in Tajikistan. One day of talks, workshops and friends in "
+"The first PyCon in Tajikistan. Two days of talks, workshops and friends in "
 "Dushanbe."
 msgstr ""
-"Первый PyCon в Таджикистане. Один день докладов, мастер-классов и друзей в "
-"Душанбе."
+"Первый PyCon в Таджикистане. Два дня докладов, воркшопов и друзей в Душанбе."
+
+msgid ""
+"The institute hosts the conference. It is the first higher education "
+"institution in Tajikistan that teaches fully in English."
+msgstr ""
+"Институт принимает конференцию у себя. Это первый в Таджикистане вуз с "
+"обучением полностью на английском языке."
+
+msgid ""
+"The institute is in the west of the city. The easiest way is a taxi: show "
+"the driver the address above, or open the map in your ride app."
+msgstr ""
+"Институт находится на западе города. Проще всего доехать на такси: покажите "
+"водителю адрес выше или откройте карту в приложении."
 
 msgid ""
 "The main street. Walk it in the evening, when the fountains are on and "
@@ -1186,14 +1379,14 @@ msgstr ""
 "сушёного кисломолочного продукта, с луком и зеленью. Едят руками из общего "
 "деревянного блюда."
 
+msgid "The photo is too large. Choose one under 5 MB."
+msgstr "Фото слишком большое. Выберите файл меньше 5 МБ."
+
 msgid "The program committee reads every proposal."
 msgstr "Программный комитет читает каждую заявку."
 
-msgid "The program is on its way"
-msgstr "Программа скоро будет"
-
-msgid "The whole conference day"
-msgstr "Весь день конференции"
+msgid "The team"
+msgstr "Команда"
 
 msgid "Then we publish the program."
 msgstr "После этого мы публикуем программу."
@@ -1218,19 +1411,52 @@ msgstr ""
 msgid "This site runs on Django."
 msgstr "Сайт работает на Django."
 
-msgid "Ticket sales open soon. Follow our Telegram channel to hear first."
-msgstr ""
-"Продажа билетов скоро откроется. Подпишитесь на Telegram-канал, чтобы узнать"
-" первыми."
+msgid "Thursday, May 6, for setup"
+msgstr "Четверг, 6 мая, для подготовки"
+
+msgid "Ticket"
+msgstr "Билет"
 
 msgid "Tickets"
 msgstr "Билеты"
+
+msgid ""
+"Tickets are not on sale yet. We will publish the sale date, the ways to pay "
+"and the refund rules here before sales open."
+msgstr ""
+"Билеты ещё не продаются. До начала продаж мы опубликуем здесь дату, способы "
+"оплаты и правила возврата."
+
+msgid ""
+"Tickets are not on sale yet. We will publish the sale date, the ways to pay "
+"and the refund rules on the Tickets page before sales open."
+msgstr ""
+"Билеты ещё не продаются. До начала продаж мы опубликуем дату, способы оплаты"
+" и правила возврата на странице «Билеты»."
 
 msgid "Tickets, financial aid and a guide to Tajikistan."
 msgstr "Билеты, финансовая помощь и гид по Таджикистану."
 
 msgid "Title"
 msgstr "Название"
+
+msgid "Two days of Python, in three languages"
+msgstr "Два дня Python на трёх языках"
+
+msgid ""
+"Two days of talks, workshops and green tea in Dushanbe. Here is everything "
+"you need as a visitor."
+msgstr ""
+"Два дня докладов, воркшопов и зелёного чая в Душанбе. Здесь всё, что нужно "
+"посетителю."
+
+msgid ""
+"Two large hotels in the centre. We have no booking deal with them, so "
+"compare prices. Smaller hotels and hostels are on the usual booking sites."
+msgstr ""
+"Два крупных отеля в центре. Особых условий у нас с ними нет, поэтому "
+"сравните цены. Небольшие отели и хостелы есть на обычных сайтах "
+"бронирования."
 
 msgid ""
 "Type your name. Python weaves a rosette that belongs only to you. The same "
@@ -1239,14 +1465,23 @@ msgstr ""
 "Введите имя. Python соткёт розетку, которая принадлежит только вам. Тот же "
 "узор будет на вашем бейдже."
 
+msgid "Use a JPG, PNG or WebP photo."
+msgstr "Загрузите фото в формате JPG, PNG или WebP."
+
 msgid "Valley"
 msgstr "Долина"
 
 msgid "Varzob gorge"
 msgstr "Варзобское ущелье"
 
-msgid "Visa"
-msgstr "Виза"
+msgid "Venue"
+msgstr "Место"
+
+msgid "Venue and travel"
+msgstr "Место и дорога"
+
+msgid "Visa and invitation letters"
+msgstr "Виза и приглашения"
 
 msgid "Visitors"
 msgstr "Посетителям"
@@ -1271,11 +1506,10 @@ msgid "Waiting list"
 msgstr "Лист ожидания"
 
 msgid ""
-"Want to give a 5-minute lightning talk? Sign up at the registration desk on "
-"the day."
+"Want to give a 5-minute lightning talk? Sign up at the registration desk."
 msgstr ""
 "Хотите выступить с 5-минутным блиц-докладом? Запишитесь на стойке "
-"регистрации в день конференции."
+"регистрации."
 
 msgid ""
 "Warm and sunny, often 20 to 30 °C in the day. Bring a jacket for the "
@@ -1312,6 +1546,9 @@ msgstr ""
 "Мы приносим Python в школы и университеты: первые программы, маленькие "
 "роботы и занятие для учителей о том, как преподавать Python."
 
+msgid "We will introduce the people on the team here soon."
+msgstr "Скоро мы познакомим вас здесь с командой."
+
 msgid "We write to every speaker by"
 msgstr "Мы ответим каждому спикеру до"
 
@@ -1328,6 +1565,16 @@ msgstr ""
 "Встречайте участников, проверяйте билеты и выдавайте бейджи. Вас все увидят "
 "первыми."
 
+msgid "What if I cannot afford it?"
+msgstr "Что делать, если билет мне не по карману?"
+
+msgid "What language are the talks in?"
+msgstr "На каком языке доклады?"
+
+msgid ""
+"What personal data this site collects, why, and how to have it deleted."
+msgstr "Какие личные данные собирает сайт, зачем и как их удалить."
+
 msgid "What to send"
 msgstr "Что прислать"
 
@@ -1336,6 +1583,12 @@ msgstr "Что узнают слушатели? 2–5 предложений. Э
 
 msgid "When"
 msgstr "Когда"
+
+msgid "When and where is it?"
+msgstr "Когда и где это будет?"
+
+msgid "When can I buy a ticket, and how do I pay?"
+msgstr "Когда можно купить билет и как оплатить?"
 
 msgid "When can you help?"
 msgstr "Когда вы можете помочь?"
@@ -1370,6 +1623,9 @@ msgstr "Мастер-классы"
 msgid "Write to"
 msgstr "Пишите на"
 
+msgid "Yes, also if it is your first one."
+msgstr "Да, даже если это ваш первый доклад."
+
 msgid "You can send up to three proposals."
 msgstr "Можно подать до трёх заявок."
 
@@ -1390,27 +1646,33 @@ msgid ""
 "Your email, and a phone number or Telegram so we can reach you quickly."
 msgstr "Ваша почта и телефон или Telegram, чтобы мы могли быстро связаться."
 
-msgid "Your logo here"
-msgstr "Здесь ваш логотип"
-
 msgid "Your name"
 msgstr "Ваше имя"
+
+msgid "Your photo"
+msgstr "Ваше фото"
 
 msgid "Your suzani"
 msgstr "Ваше сюзане"
 
+msgid "Your talk could be here. Send your proposal by %(date)s."
+msgstr "Здесь может быть ваш доклад. Отправьте заявку до %(date)s."
+
 msgid "home"
 msgstr "главная"
+
+msgid "somoni"
+msgstr "сомони"
 
 msgid "whether the proposal is accepted or not."
 msgstr "независимо от того, принята заявка или нет."
 
 msgid ""
 "“Hello, world” in Tajik. The first PyCon in Tajikistan: talks, workshops and"
-" green tea for 100 Pythonistas in Dushanbe."
+" green tea for 150 participants in Dushanbe."
 msgstr ""
 "«Привет, мир» по-таджикски. Первый PyCon в Таджикистане: доклады, воркшопы и"
-" зелёный чай для 100 питонистов в Душанбе."
+" зелёный чай для 150 участников в Душанбе."
 
 msgid "%(days)s day to go"
 msgid_plural "%(days)s days to go"

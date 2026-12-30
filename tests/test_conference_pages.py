@@ -71,8 +71,8 @@ def test_home_has_a_door_for_each_audience(client):
 def test_call_for_speakers_states_what_speakers_need(client):
     page = client.get("/en/speak/").content.decode()
     for text in (
-        "1 February 2027",  # deadline
-        "1 March 2027",  # when speakers hear back
+        "February 1, 2027",  # deadline
+        "March 1, 2027",  # when speakers hear back
         "Tajik, Russian or English",
         "25 minutes",
         "90 minutes",
@@ -122,7 +122,7 @@ def test_proposal_needs_abstract_and_bio(client):
 def test_sponsors_page_shows_cohost_packages_and_booths(client):
     call_command("seed_tiers", verbosity=0)
     page = client.get("/en/sponsors/").content.decode()
-    assert "Co-hosted with" in page and ">Alif<" in page
+    assert "Co-hosted with" in page and 'alt="Alif"' in page
     assert "Summit" in page and "Price on request" in page
     assert "Startup table" in page and "Community table" in page
     assert "sponsors@pycon.tj" in page
@@ -162,12 +162,12 @@ def test_volunteer_application_keeps_role_and_availability(client):
             "name": "Test",
             "email": "v@example.com",
             "role": "speakers",
-            "availability": ["morning", "afternoon"],
+            "availability": ["fri_morning", "sat_afternoon"],
         },
     )
     application = VolunteerApplication.objects.get()
     assert application.role == "speakers"
-    assert application.availability == "morning,afternoon"
+    assert application.availability == "fri_morning,sat_afternoon"
 
 
 def test_volunteer_must_say_when_they_can_help(client):

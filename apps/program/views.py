@@ -13,7 +13,9 @@ def schedule(request: HttpRequest) -> HttpResponse:
     if level:
         talks = talks.filter(level=level)
     context = {
-        "talks": talks,
+        "talks": talks.filter(start__isnull=False),
+        "filtered": bool(language or level),
+        **talks.showcase(),
         "languages": Language.choices,
         "levels": Talk.Level.choices,
         "selected": {"language": language, "level": level},
@@ -32,7 +34,7 @@ def speak(request: HttpRequest) -> HttpResponse:
 
     from .forms import ProposalForm
 
-    form = ProposalForm(request.POST or None)
+    form = ProposalForm(request.POST or None, request.FILES or None)
     context = {"form": form, "submit": _("Send my proposal")}
     if request.method == "POST" and form.is_valid():
         form.save()

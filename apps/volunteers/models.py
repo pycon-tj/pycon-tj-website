@@ -13,10 +13,12 @@ class VolunteerApplication(models.Model):
         ANY = "any", _("Anything that helps")
 
     class Availability(models.TextChoices):
-        SETUP_DAY = "setup_day", _("The day before, for setup")
-        MORNING = "morning", _("Conference day, morning")
-        AFTERNOON = "afternoon", _("Conference day, afternoon")
-        FULL_DAY = "full_day", _("The whole conference day")
+        SETUP_DAY = "setup_day", _("Thursday, May 6, for setup")
+        FRIDAY_MORNING = "fri_morning", _("Friday, May 7, morning")
+        FRIDAY_AFTERNOON = "fri_afternoon", _("Friday, May 7, afternoon")
+        SATURDAY_MORNING = "sat_morning", _("Saturday, May 8, morning")
+        SATURDAY_AFTERNOON = "sat_afternoon", _("Saturday, May 8, afternoon")
+        BOTH_DAYS = "both_days", _("Both conference days")
 
     name = models.CharField(_("Full name"), max_length=200)
     email = models.EmailField(_("Email"))
