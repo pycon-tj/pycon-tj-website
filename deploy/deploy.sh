@@ -14,9 +14,12 @@ git reset --quiet --hard FETCH_HEAD
 compose="docker compose -f deploy/docker-compose.prod.yml"
 domain="$(grep -E '^SITE_DOMAIN=' deploy/.env | cut -d= -f2)"
 
-$compose up -d --build --remove-orphans
-$compose exec -T web uv run --no-dev python manage.py migrate --noinput
-$compose exec -T web uv run --no-dev python manage.py seed_tiers
+# Migrate once, in a throwaway container, before the new version starts.
+# If a migration fails, the script stops here and the old version keeps running.
+$compose build web
+$compose run --rm -T web uv run --no-dev python manage.py migrate --noinput </dev/null
+$compose run --rm -T web uv run --no-dev python manage.py seed_tiers </dev/null
+$compose up -d --remove-orphans
 docker image prune -f >/dev/null
 
 check="import urllib.request as u; u.urlopen(u.Request('http://127.0.0.1:8000/en/', headers={'Host': '$domain', 'X-Forwarded-Proto': 'https'}), timeout=5)"
